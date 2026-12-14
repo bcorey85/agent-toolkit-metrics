@@ -1,0 +1,46 @@
+.metric-charts {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.75rem;
+  margin: 0.75rem 0 1.25rem;
+}
+@media (max-width: 720px) {
+  .metric-charts {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+.delta-chip {
+  display: inline-block;
+  margin: 0 0.25rem 0.25rem 0;
+  padding: 0 0.55rem;
+  border: 1px solid var(--grey);
+  border-radius: 999px;
+  color: var(--fg);
+  font-size: 12px;
+  white-space: nowrap;
+}
+.table-wrap {
+  overflow-x: auto;
+}
+.install {
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  padding: 0.2rem 0.9rem 0.7rem;
+  margin: 1.25rem 0;
+}
+.install pre {
+  overflow-x: auto;
+  white-space: pre;
+  color: var(--fg);
+}
+.notes h2 {
+  margin-top: 1.75rem;
+}
+.notes h3 {
+  margin: 0.9rem 0 0.4rem;
+  color: var(--muted);
+}
+.notes details {
+  margin: 0.35rem 0;
+}

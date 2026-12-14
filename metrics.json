@@ -1,0 +1,424 @@
+{
+  "data_through": "2026-12-11",
+  "partial": {
+    "week": "2026-12-07",
+    "through": "2026-12-11"
+  },
+  "floor": 5,
+  "thin_below": 10,
+  "weeks": [
+    {
+      "week": "2026-09-07",
+      "thin": false,
+      "tickets": 1,
+      "withheld": true,
+      "usd": null,
+      "usd_status": "withheld",
+      "prompts": null,
+      "minutes": null,
+      "caught_before_merge": null,
+      "reached_pr_or_prod": null,
+      "escape_status": "withheld"
+    },
+    {
+      "week": "2026-09-14",
+      "thin": false,
+      "tickets": 1,
+      "withheld": true,
+      "usd": null,
+      "usd_status": "withheld",
+      "prompts": null,
+      "minutes": null,
+      "caught_before_merge": null,
+      "reached_pr_or_prod": null,
+      "escape_status": "withheld"
+    },
+    {
+      "week": "2026-09-21",
+      "thin": true,
+      "tickets": 8,
+      "withheld": false,
+      "usd": 145.61,
+      "usd_status": "ok",
+      "prompts": 36.5,
+      "minutes": 360.5,
+      "caught_before_merge": 2.75,
+      "reached_pr_or_prod": 0.125,
+      "escape_status": "ok"
+    },
+    {
+      "week": "2026-09-28",
+      "thin": true,
+      "tickets": 7,
+      "withheld": false,
+      "usd": 121.99,
+      "usd_status": "ok",
+      "prompts": 7.0,
+      "minutes": 34.4,
+      "caught_before_merge": 1.857,
+      "reached_pr_or_prod": 0.286,
+      "escape_status": "ok"
+    },
+    {
+      "week": "2026-10-05",
+      "thin": false,
+      "tickets": 12,
+      "withheld": false,
+      "usd": 172.02,
+      "usd_status": "ok",
+      "prompts": 49.5,
+      "minutes": 177.1,
+      "caught_before_merge": 0.75,
+      "reached_pr_or_prod": 0.083,
+      "escape_status": "ok"
+    },
+    {
+      "week": "2026-10-12",
+      "thin": true,
+      "tickets": 7,
+      "withheld": false,
+      "usd": 138.31,
+      "usd_status": "ok",
+      "prompts": 34.0,
+      "minutes": 127.7,
+      "caught_before_merge": 0.857,
+      "reached_pr_or_prod": 0.286,
+      "escape_status": "ok"
+    },
+    {
+      "week": "2026-10-19",
+      "thin": false,
+      "tickets": 17,
+      "withheld": false,
+      "usd": 51.76,
+      "usd_status": "ok",
+      "prompts": 30.0,
+      "minutes": 195.8,
+      "caught_before_merge": 0.0,
+      "reached_pr_or_prod": 0.0,
+      "escape_status": "ok"
+    },
+    {
+      "week": "2026-10-26",
+      "thin": false,
+      "tickets": 10,
+      "withheld": false,
+      "usd": 33.73,
+      "usd_status": "ok",
+      "prompts": 22.0,
+      "minutes": 165.6,
+      "caught_before_merge": null,
+      "reached_pr_or_prod": null,
+      "escape_status": "no_data"
+    },
+    {
+      "week": "2026-11-02",
+      "thin": false,
+      "tickets": 12,
+      "withheld": false,
+      "usd": 151.59,
+      "usd_status": "ok",
+      "prompts": 26.0,
+      "minutes": 148.7,
+      "caught_before_merge": 0.0,
+      "reached_pr_or_prod": 2.167,
+      "escape_status": "ok"
+    },
+    {
+      "week": "2026-11-09",
+      "thin": false,
+      "tickets": 12,
+      "withheld": false,
+      "usd": null,
+      "usd_status": "unknown_model",
+      "prompts": 35.0,
+      "minutes": 134.7,
+      "caught_before_merge": 1.167,
+      "reached_pr_or_prod": 0.417,
+      "escape_status": "ok"
+    },
+    {
+      "week": "2026-11-16",
+      "thin": false,
+      "tickets": 19,
+      "withheld": false,
+      "usd": 63.79,
+      "usd_status": "ok",
+      "prompts": 10.0,
+      "minutes": 49.5,
+      "caught_before_merge": 0.842,
+      "reached_pr_or_prod": 0.684,
+      "escape_status": "ok"
+    },
+    {
+      "week": "2026-11-23",
+      "thin": true,
+      "tickets": 8,
+      "withheld": false,
+      "usd": 208.95,
+      "usd_status": "ok",
+      "prompts": 32.5,
+      "minutes": 196.0,
+      "caught_before_merge": 1.75,
+      "reached_pr_or_prod": 2.5,
+      "escape_status": "ok"
+    },
+    {
+      "week": "2026-11-30",
+      "thin": false,
+      "tickets": 24,
+      "withheld": false,
+      "usd": 60.23,
+      "usd_status": "ok",
+      "prompts": 14.5,
+      "minutes": 60.6,
+      "caught_before_merge": 0.208,
+      "reached_pr_or_prod": 0.542,
+      "escape_status": "ok"
+    },
+    {
+      "week": "2026-12-07",
+      "thin": false,
+      "tickets": 14,
+      "withheld": false,
+      "usd": 111.41,
+      "usd_status": "ok",
+      "prompts": 52.0,
+      "minutes": 186.5,
+      "caught_before_merge": 0.286,
+      "reached_pr_or_prod": 0.143,
+      "escape_status": "ok"
+    },
+    {
+      "week": "2026-12-14",
+      "thin": false,
+      "tickets": null,
+      "withheld": false,
+      "usd": null,
+      "usd_status": "no_data",
+      "prompts": null,
+      "minutes": null,
+      "caught_before_merge": null,
+      "reached_pr_or_prod": null,
+      "escape_status": "no_data"
+    }
+  ],
+  "releases": [
+    {
+      "tag": "v1.0.0",
+      "date": "2026-12-14",
+      "week": "2026-12-14",
+      "notes": [
+        {
+          "change_type": "fixed",
+          "title": "adr finish and branch-prep handle git-ignored plan folders",
+          "description": "adr_flow finish deletes git-ignored plan folders with plan.md and branch-prep resolves git-ignored branch plans.",
+          "note": "2026-12-13-adr-finish-and-branch-prep-handle-git-ignored-plan.md"
+        },
+        {
+          "change_type": "fixed",
+          "title": "agent-model-guard checks user agent pin when project agent lacks model",
+          "description": "agent-model-guard checks the user agent file when a repo ships a model-less agent of the same name.",
+          "note": "2026-12-13-agent-model-guard-checks-user-agent-pin-when.md"
+        },
+        {
+          "change_type": "changed",
+          "title": "Cut on-demand semver toolkit releases in place of weekly tags",
+          "description": "Toolkit releases are vMAJOR.MINOR.PATCH tags cut on demand from a tested master tip, and the telemetry stamp records them.",
+          "note": "2026-12-13-cut-on-demand-semver-toolkit-releases-in-place-of.md"
+        },
+        {
+          "change_type": "fixed",
+          "title": "land_lane polls PR state briefly after publish",
+          "description": "land_lane polls GitHub PR state briefly after publishing instead of failing immediately on propagation lag.",
+          "note": "2026-12-13-land-lane-polls-pr-state-briefly-after-publish.md"
+        }
+      ]
+    },
+    {
+      "tag": "v1.1.0",
+      "date": "2026-12-14",
+      "week": "2026-12-14",
+      "notes": [
+        {
+          "change_type": "changed",
+          "title": "Extract steps for clarity rather than line count",
+          "description": "Keep a cohesive function intact when moving steps out would make its control flow harder to follow.",
+          "note": "2026-12-13-extract-steps-for-clarity-rather-than-line-count.md"
+        },
+        {
+          "change_type": "changed",
+          "title": "Reviewers give no level and check their own labels before handing back",
+          "description": "check-labels derives each finding's level from its rule ID, reviewers get the classes and rule-ID source in their prompt and run the check themselves, and the main session gets the exact call.",
+          "note": "2026-12-13-reviewers-give-no-level-and-check-their-own-labels.md"
+        },
+        {
+          "change_type": "changed",
+          "title": "Share the operation while preserving caller contracts",
+          "description": "Choose shared work by tracing callers and checking the assumptions behind costly common paths.",
+          "note": "2026-12-13-share-the-operation-while-preserving-caller.md"
+        },
+        {
+          "change_type": "changed",
+          "title": "Standalone review runs its loop on a Sonnet code-fork",
+          "description": "/review resolves its inputs in the main session and runs the review loop in the new review-run skill on a code-fork, relaying the stop as /review findings= already does.",
+          "note": "2026-12-13-standalone-review-runs-its-loop-on-a-sonnet-code.md"
+        },
+        {
+          "change_type": "changed",
+          "title": "The review loop picks reviewers from file names and counts and the code-reviewer reads its own churn",
+          "description": "The review loop chooses reviewers and lenses from diff stat counts and file names only, never reads the diff body itself, hands the churn lookup to the code-reviewer, and leaves the weekly toolkit brief to the skill that started it.",
+          "note": "2026-12-13-the-review-loop-picks-reviewers-from-file-names.md"
+        },
+        {
+          "change_type": "changed",
+          "title": "Trace what a forwarding layer contributes before removing it",
+          "description": "Distinguish a redundant hop from a useful domain entry point during simplification.",
+          "note": "2026-12-13-trace-what-a-forwarding-layer-contributes-before.md"
+        },
+        {
+          "change_type": "removed",
+          "title": "Trim dead script_utils helpers and decouple live code scripts from code_wait",
+          "description": "Delete eight zero-caller helpers from script_utils and script_core, and move /code run-folder path lookup out of code_wait into lib/code_run_folder.py so live phase_start and plan_edit no longer import code_wait.",
+          "note": "2026-12-13-trim-dead-script-utils-helpers-and-decouple-live.md"
+        }
+      ]
+    },
+    {
+      "tag": "v1.2.0",
+      "date": "2026-12-14",
+      "week": "2026-12-14",
+      "notes": [
+        {
+          "change_type": "fixed",
+          "title": "Coder gate inspects saved and same-call Python scratch scripts",
+          "description": "coder_gate.py bash-hook inspects saved and same-call Python scratch scripts before launch and refuses repo writes while preserving read-only scratch scripts.",
+          "note": "2026-12-13-coder-gate-inspects-saved-and-same-call-python.md"
+        },
+        {
+          "change_type": "removed",
+          "title": "Delete 18 dead helpers across script_core, script_state_io, script_text and phase_start",
+          "description": "Delete 18 zero-caller functions and classes across script_core, script_state_io, script_text, script_utils and phase_start plus their dead unit tests.",
+          "note": "2026-12-13-delete-18-dead-helpers-across-script-core-script.md"
+        },
+        {
+          "change_type": "changed",
+          "title": "Derive toolkit release level and notes from change files",
+          "description": "The toolkit release picks its level and notes from the change files added since the newest release.",
+          "note": "2026-12-13-derive-toolkit-release-level-and-notes-from-change.md"
+        },
+        {
+          "change_type": "changed",
+          "title": "One native-shaped code-reviewer replaces round one's two lens code-reviewers",
+          "description": "Round one of the review loop sends one code-reviewer that runs the state and inputs lenses as two angles in one context, with its rubric and premise check inline and non-blocking findings capped, in place of two lens code-reviewers.",
+          "note": "2026-12-13-one-native-shaped-code-reviewer-replaces-round-one.md"
+        }
+      ]
+    },
+    {
+      "tag": "v1.3.0",
+      "date": "2026-12-14",
+      "week": "2026-12-14",
+      "notes": [
+        {
+          "change_type": "fixed",
+          "title": "Claim key owned by the toolkit and PR repo checked at open",
+          "description": "lane_pr.py claims returns the lane's repo key and the open-PR path refuses a PR in another repo.",
+          "note": "2026-12-13-claim-key-owned-by-the-toolkit-and-pr-repo-checked.md"
+        },
+        {
+          "change_type": "fixed",
+          "title": "Fix merge_gate and land_lane after submodule split, local suite lookup, PR head polling, and same-day settled rulings",
+          "description": "Fix four landing-script defects: skip absent toolkit paths in dotfiles lanes, resolve local suite commands per repo (with --suite), poll GitHub PR headRefOid briefly after merging master, and compare same-day settled ruling timestamps against finding generated.at.",
+          "note": "2026-12-13-fix-merge-gate-and-land-lane-after-submodule-split.md"
+        },
+        {
+          "change_type": "fixed",
+          "title": "Landing check reads claims per repo (lib/issue_claims.py)",
+          "description": "The landing check counts only claims made in the PR's own repo.",
+          "note": "2026-12-13-landing-check-reads-claims-per-repo-lib-issue.md"
+        },
+        {
+          "change_type": "fixed",
+          "title": "Landing check refuses cleanly on an unreadable claim; lane_pr claims mode",
+          "description": "lane_pr.py claims prints an issue's per-repo claim records, and an unreadable claim that is the newest for its repo stops landing with a clear error.",
+          "note": "2026-12-13-landing-check-refuses-cleanly-on-an-unreadable.md"
+        },
+        {
+          "change_type": "removed",
+          "title": "Turn-end gate no longer blocks announced-step messages or staged claims",
+          "description": "The turn-end gate no longer blocks announced-step messages (rule 2) or staged claims.",
+          "note": "2026-12-13-turn-end-gate-no-longer-blocks-announced-step.md"
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "line": "v1.0",
+      "tags": [
+        "v1.0.0"
+      ],
+      "tickets": null,
+      "withheld": false,
+      "usd": null,
+      "usd_status": "no_data",
+      "prompts": null,
+      "minutes": null,
+      "caught_before_merge": null,
+      "reached_pr_or_prod": null,
+      "escape_status": "no_data",
+      "deltas": null
+    },
+    {
+      "line": "v1.1",
+      "tags": [
+        "v1.1.0"
+      ],
+      "tickets": null,
+      "withheld": false,
+      "usd": null,
+      "usd_status": "no_data",
+      "prompts": null,
+      "minutes": null,
+      "caught_before_merge": null,
+      "reached_pr_or_prod": null,
+      "escape_status": "no_data",
+      "deltas": null
+    },
+    {
+      "line": "v1.2",
+      "tags": [
+        "v1.2.0"
+      ],
+      "tickets": null,
+      "withheld": false,
+      "usd": null,
+      "usd_status": "no_data",
+      "prompts": null,
+      "minutes": null,
+      "caught_before_merge": null,
+      "reached_pr_or_prod": null,
+      "escape_status": "no_data",
+      "deltas": null
+    },
+    {
+      "line": "v1.3",
+      "tags": [
+        "v1.3.0"
+      ],
+      "tickets": null,
+      "withheld": false,
+      "usd": null,
+      "usd_status": "no_data",
+      "prompts": null,
+      "minutes": null,
+      "caught_before_merge": null,
+      "reached_pr_or_prod": null,
+      "escape_status": "no_data",
+      "deltas": null
+    }
+  ],
+  "mixed_tickets": null,
+  "unstamped_tickets": null
+}

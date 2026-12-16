@@ -1,8 +1,8 @@
 {
-  "data_through": "2026-12-11",
+  "data_through": "2026-12-16",
   "partial": {
-    "week": "2026-12-07",
-    "through": "2026-12-11"
+    "week": "2026-12-14",
+    "through": "2026-12-16"
   },
   "floor": 5,
   "thin_below": 10,
@@ -64,7 +64,7 @@
       "thin": false,
       "tickets": 12,
       "withheld": false,
-      "usd": 172.02,
+      "usd": 171.93,
       "usd_status": "ok",
       "prompts": 49.5,
       "minutes": 177.1,
@@ -179,28 +179,28 @@
     {
       "week": "2026-12-07",
       "thin": false,
-      "tickets": 14,
+      "tickets": 15,
       "withheld": false,
-      "usd": 111.41,
+      "usd": 104.42,
       "usd_status": "ok",
-      "prompts": 52.0,
-      "minutes": 186.5,
-      "caught_before_merge": 0.286,
-      "reached_pr_or_prod": 0.143,
+      "prompts": 50.0,
+      "minutes": 192.8,
+      "caught_before_merge": 0.267,
+      "reached_pr_or_prod": 0.133,
       "escape_status": "ok"
     },
     {
       "week": "2026-12-14",
       "thin": false,
-      "tickets": null,
+      "tickets": 10,
       "withheld": false,
-      "usd": null,
-      "usd_status": "no_data",
-      "prompts": null,
-      "minutes": null,
-      "caught_before_merge": null,
-      "reached_pr_or_prod": null,
-      "escape_status": "no_data"
+      "usd": 19.12,
+      "usd_status": "ok",
+      "prompts": 14.0,
+      "minutes": 72.6,
+      "caught_before_merge": 0.0,
+      "reached_pr_or_prod": 0.2,
+      "escape_status": "ok"
     }
   ],
   "releases": [
@@ -551,12 +551,12 @@
       "tags": [
         "v1.4.0"
       ],
-      "tickets": null,
+      "tickets": 6,
       "withheld": false,
-      "usd": null,
-      "usd_status": "no_data",
-      "prompts": null,
-      "minutes": null,
+      "usd": 27.73,
+      "usd_status": "ok",
+      "prompts": 24.5,
+      "minutes": 135.8,
       "caught_before_merge": null,
       "reached_pr_or_prod": null,
       "escape_status": "no_data",
@@ -579,6 +579,6 @@
       "deltas": null
     }
   ],
-  "mixed_tickets": null,
-  "unstamped_tickets": null
+  "mixed_tickets": 0,
+  "unstamped_tickets": 4
 }

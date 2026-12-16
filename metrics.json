@@ -351,6 +351,134 @@
           "note": "2026-12-13-turn-end-gate-no-longer-blocks-announced-step.md"
         }
       ]
+    },
+    {
+      "tag": "v1.4.0",
+      "date": "2026-12-14",
+      "week": "2026-12-14",
+      "notes": [
+        {
+          "change_type": "fixed",
+          "title": "Helper catalog reads TypeScript trees with NUL bytes and large trees",
+          "description": "The shape-clone helper catalog no longer comes back empty on TypeScript trees: tree-sitter XML with control characters or a trailing error line now parses, and large trees run in batches under the memory cap.",
+          "note": "2026-12-14-helper-catalog-reads-typescript-trees-with-nul.md"
+        },
+        {
+          "change_type": "changed",
+          "title": "Release workflow refuses patch bump for non-patch change kinds",
+          "description": "The toolkit release workflow requires at least a minor bump when any added change file has a kind other than fix or procedure-rule.",
+          "note": "2026-12-14-release-workflow-refuses-patch-bump-for-non-patch.md"
+        }
+      ]
+    },
+    {
+      "tag": "v1.5.0",
+      "date": "2026-12-15",
+      "week": "2026-12-14",
+      "notes": [
+        {
+          "change_type": "fixed",
+          "title": "Branch review credit requires suite coverage and a current criteria verdict",
+          "description": "A setting-skipped close needs green suite evidence. A criteria run cannot write credit from a missing, stale, unfinished or failing verdict.",
+          "note": "2026-12-14-branch-review-credit-requires-suite-coverage-and-a.md"
+        },
+        {
+          "change_type": "changed",
+          "title": "Collapse verifier_rows.py and test_review_driver.py below 800 lines",
+          "description": "Extract verifier state and row logging into verifier_rows_store.py and split test_review_driver.py into focused credit and base-commit modules so all files stay under 800 lines.",
+          "note": "2026-12-14-collapse-verifier-rows-py-and-test-review-driver.md"
+        },
+        {
+          "change_type": "changed",
+          "title": "Drop adr_flow status, add no-ADR plan cleanup, and prompt for PR and ADR after close-branch recap",
+          "description": "Remove adr_flow.py status, add adr_flow.py finish --no-adr for safe plan-folder deletion when no ADR is written, and have /close-branch prompt after the recap to commit, push, open the PR, run /adr, and delete the plan folder.",
+          "note": "2026-12-14-drop-adr-flow-status-add-no-adr-plan-cleanup-and.md"
+        },
+        {
+          "change_type": "removed",
+          "title": "Drop mechanical Comment #n verdict rows from verifier_rows",
+          "description": "verifier_rows no longer turns ticket comments into required Comment #n verdict labels or accepts no-criterion; plan-verifier reads ## Comments as normal ticket prose and flags only comments that add or change an AC.",
+          "note": "2026-12-14-drop-mechanical-comment-n-verdict-rows-from.md"
+        },
+        {
+          "change_type": "fixed",
+          "title": "Phase credit survives test failures that already fail on the base commit",
+          "description": "A phase whose targeted check fails only on unittest-format tests that fail the same way on the base commit now earns phase credit.",
+          "note": "2026-12-14-phase-credit-survives-test-failures-that-already.md"
+        },
+        {
+          "change_type": "fixed",
+          "title": "Reuse a green suite run past commits outside the push paths",
+          "description": "When suite.yml did not run on HEAD, a green branch run with identical suite inputs can cover it.",
+          "note": "2026-12-14-reuse-a-green-suite-run-past-commits-outside-the.md"
+        },
+        {
+          "change_type": "fixed",
+          "title": "Reviewers read severity packs through check-labels and log full levels",
+          "description": "The review loop gets the grading text from the label validator and passes full level names to the finding logger.",
+          "note": "2026-12-14-reviewers-read-severity-packs-through-check-labels.md"
+        },
+        {
+          "change_type": "changed",
+          "title": "Smell-reviewer greps for existing code each added inline block re-implements",
+          "description": "The smell-reviewer gets a reuse-search step: for each inline block the diff adds, it greps the block's file and sibling modules for an existing helper, schema, constant or closure that does the same job, and reports a re-implementation as smell:S2 naming it.",
+          "note": "2026-12-14-smell-reviewer-greps-for-existing-code-each-added.md"
+        },
+        {
+          "change_type": "fixed",
+          "title": "Stop leaves a choice between fixes to the user",
+          "description": "A question offering two fixes can reach the user even when it opens like a request for permission.",
+          "note": "2026-12-14-stop-leaves-a-choice-between-fixes-to-the-user.md"
+        },
+        {
+          "change_type": "changed",
+          "title": "The backend rule leaves params a stock framework component parses to that component",
+          "description": "rules/backend.md still has the coder validate every handler field at the boundary, and now sends params a framework's stock component parses, such as its pagination or filter class, to that component instead of hand validation.",
+          "note": "2026-12-14-the-backend-rule-leaves-params-a-stock-framework.md"
+        },
+        {
+          "change_type": "fixed",
+          "title": "Triage escalates access changes rather than mentions of existing guards",
+          "description": "Triage sizes unchanged access normally and reserves mandatory deep access review for new or changed boundaries.",
+          "note": "2026-12-14-triage-escalates-access-changes-rather-than.md"
+        },
+        {
+          "change_type": "changed",
+          "title": "Triage explains impact, evidence and scope before recommending a route",
+          "description": "The triage report explains what happens now, the expected change, evidence, file responsibilities, estimate, risks and an observable check.",
+          "note": "2026-12-14-triage-explains-impact-evidence-and-scope-before.md"
+        },
+        {
+          "change_type": "fixed",
+          "title": "Triage passes the resolved task to a fresh code run",
+          "description": "A code handoff carries the repo, task and acceptance criteria even without a plan folder.",
+          "note": "2026-12-14-triage-passes-the-resolved-task-to-a-fresh-code.md"
+        },
+        {
+          "change_type": "fixed",
+          "title": "Verify shell-expanded review bases against the targeted check",
+          "description": "Both code-fork handback hooks use the completed check\u2019s commit instead of resolving a shell placeholder as a Git revision.",
+          "note": "2026-12-14-verify-shell-expanded-review-bases-against-the.md"
+        },
+        {
+          "change_type": "fixed",
+          "title": "Record plan-verifier outcomes on a later verdict",
+          "description": "When a later verifier report settles a gap, intake sees the outcome on the original finding.",
+          "note": "2026-12-15-record-plan-verifier-outcomes-on-a-later-verdict.md"
+        },
+        {
+          "change_type": "changed",
+          "title": "Split fork_review.py into command parsing, transcript reading, and review-gap verification",
+          "description": "Split claude/.claude/scripts/lib/fork_review.py (836 lines) into fork_review_commands.py (212 lines), fork_review_transcript.py (417 lines), and fork_review.py (268 lines) with no behavior changes.",
+          "note": "2026-12-15-split-fork-review-py-into-command-parsing.md"
+        },
+        {
+          "change_type": "fixed",
+          "title": "Stop distinguishes short action alternatives from leaving state unchanged",
+          "description": "Short bare-object action alternatives pass Stop as choices while keep/leave unchanged-state alternatives still block.",
+          "note": "2026-12-15-stop-distinguishes-short-action-alternatives-from.md"
+        }
+      ]
     }
   ],
   "lines": [
@@ -406,6 +534,38 @@
       "line": "v1.3",
       "tags": [
         "v1.3.0"
+      ],
+      "tickets": null,
+      "withheld": false,
+      "usd": null,
+      "usd_status": "no_data",
+      "prompts": null,
+      "minutes": null,
+      "caught_before_merge": null,
+      "reached_pr_or_prod": null,
+      "escape_status": "no_data",
+      "deltas": null
+    },
+    {
+      "line": "v1.4",
+      "tags": [
+        "v1.4.0"
+      ],
+      "tickets": null,
+      "withheld": false,
+      "usd": null,
+      "usd_status": "no_data",
+      "prompts": null,
+      "minutes": null,
+      "caught_before_merge": null,
+      "reached_pr_or_prod": null,
+      "escape_status": "no_data",
+      "deltas": null
+    },
+    {
+      "line": "v1.5",
+      "tags": [
+        "v1.5.0"
       ],
       "tickets": null,
       "withheld": false,

@@ -479,6 +479,139 @@
           "note": "2026-12-15-stop-distinguishes-short-action-alternatives-from.md"
         }
       ]
+    },
+    {
+      "tag": "v1.6.0",
+      "date": "2026-12-16",
+      "week": "2026-12-14",
+      "notes": [
+        {
+          "change_type": "fixed",
+          "title": "Start a code phase before writing run notes or stopping early",
+          "description": "Start the phase before notes or an early stop, save its base and stop if old instructions could be reused.",
+          "note": "2026-12-13-start-a-code-phase-before-writing-run-notes-or.md"
+        },
+        {
+          "change_type": "fixed",
+          "title": "Auto mode allows the /code bookkeeping scripts phase_start and loop_credit",
+          "description": "settings.json allows phase_start.py and loop_credit.py in permissions and in the auto mode allow list, so a /code fork's start and tick steps are no longer denied.",
+          "note": "2026-12-15-auto-mode-allows-the-code-bookkeeping-scripts.md"
+        },
+        {
+          "change_type": "fixed",
+          "title": "Cancelling a /code fork stops child agents from the caller via fork_children.py",
+          "description": "Cancelling a /code code-fork stops live child agents from the calling session via fork_children.py instead of asking the fork to TaskStop its own children.",
+          "note": "2026-12-15-cancelling-a-code-fork-stops-child-agents-from-the.md"
+        },
+        {
+          "change_type": "fixed",
+          "title": "Check lane reports_to on /code resume, refuse stale stop.md in code_relay, and verify applied findings",
+          "description": "Check lane reports_to on /code resume, refuse stale stop.md files older than phase-start markers in code_relay.py, and verify applied findings against git diff (or untracked files) before reporting them.",
+          "note": "2026-12-15-check-lane-reports-to-on-code-resume-refuse-stale.md"
+        },
+        {
+          "change_type": "fixed",
+          "title": "Coder gate allows direct intra-repo mv with strict source and sensitive destination limits",
+          "description": "coder_gate.py bash-hook allows a coder's direct intra-repo plain mv while keeping git mv blocked in git-discipline-gate and refusing external sources, indirect launchers, symlink escapes, .git targets, and sensitive destinations.",
+          "note": "2026-12-15-coder-gate-allows-direct-intra-repo-mv-with-strict.md"
+        },
+        {
+          "change_type": "fixed",
+          "title": "Confirm a published PR without requiring its issue to stay open",
+          "description": "When the queue issue closes before GitHub reports the merge, confirmation keeps polling for the exact published PR.",
+          "note": "2026-12-15-confirm-a-published-pr-without-requiring-its-issue.md"
+        },
+        {
+          "change_type": "fixed",
+          "title": "Landing a checked PR no longer requires moving a shared or pinned checkout",
+          "description": "Verified agent-evals PRs can land over peer edits and agent-toolkit PRs can land with main detached. A failed local sync after a confirmed PR merge reports the checkout without failing the landing.",
+          "note": "2026-12-15-landing-a-checked-pr-no-longer-requires-moving-a.md"
+        },
+        {
+          "change_type": "fixed",
+          "title": "Preserve verbatim run notes across /code resume phases and set aside stale run notes",
+          "description": "Invalidate stale start records and older run notes on /code resume after an unstarted fresh launch or plan switch, preserve launch and plan metadata across ticked phases, and include run-notes.txt in the Step 3 coder prompt template.",
+          "note": "2026-12-15-preserve-verbatim-run-notes-across-code-resume.md"
+        },
+        {
+          "change_type": "fixed",
+          "title": "Quality check cap detects Bash-made file changes and non-git tree state",
+          "description": "quality_check_cap.py detects Bash-made changes across non-git directories, referenced external or gitignored paths, and chained && writes in scope without exempting Bash.",
+          "note": "2026-12-15-quality-check-cap-detects-bash-made-file-changes.md"
+        },
+        {
+          "change_type": "removed",
+          "title": "Remove the /code fork stop-file check",
+          "description": "Removed the /code fork stop-file check because the bench dropped it.",
+          "note": "2026-12-15-remove-the-code-fork-stop-file-check.md"
+        },
+        {
+          "change_type": "fixed",
+          "title": "Report all check-labels errors with pack rules and fix valid findings after label retry",
+          "description": "Report all invalid findings with valid pack rule IDs in check-labels and proceed to Step 5 fixes when only label validation still fails after one retry.",
+          "note": "2026-12-15-report-all-check-labels-errors-with-pack-rules-and.md"
+        },
+        {
+          "change_type": "changed",
+          "title": "Report lane_reports_to in plan_check owner JSON for lane worktrees (script groundwork for #39)",
+          "description": "Report lane_reports_to in plan_check.py owner JSON and append the lane escalation rule for plan- and session-owned criteria inside a herdr lane worktree (script groundwork only; #39 remains open for prose/replay).",
+          "note": "2026-12-15-report-lane-reports-to-in-plan-check-owner-json.md"
+        },
+        {
+          "change_type": "fixed",
+          "title": "Require current close-recap.md with concentration lines and concrete smoke-test checklist before close-pass tick",
+          "description": "Refuse to tick a /close-branch phase until a current close-recap.md carries the concentration gate line, diff split line, and concrete smoke-test checklist steps.",
+          "note": "2026-12-15-require-current-close-recap-md-with-concentration.md"
+        },
+        {
+          "change_type": "fixed",
+          "title": "Route close-branch Step 4 through review-run outside code-fork",
+          "description": "Extend review-run with close-branch loop parameters and route close-branch Step 4 through review-run outside code-fork.",
+          "note": "2026-12-15-route-close-branch-step-4-through-review-run.md"
+        },
+        {
+          "change_type": "fixed",
+          "title": "Stale run notes from an earlier run no longer reach coders",
+          "description": "Run notes belong to one run: notes left by an earlier run are set aside, never injected.",
+          "note": "2026-12-15-stale-run-notes-from-an-earlier-run-no-longer.md"
+        },
+        {
+          "change_type": "fixed",
+          "title": "Targeted and discovered Django checks skip non-Python root manage.py wrappers",
+          "description": "Django check discovery and targeted gate commands distinguish real Python manage.py scripts from shell wrappers, preferring a real subfolder manage.py or invoking the wrapper through its declared shell.",
+          "note": "2026-12-15-targeted-and-discovered-django-checks-skip-non.md"
+        },
+        {
+          "change_type": "fixed",
+          "title": "Targeted phase checks run repo pre-commit hooks on changed files",
+          "description": "full_check.py --targeted runs configured pre-commit hooks on changed files (with ruff fallback when pre-commit is unavailable), restoring hook-rewritten files and failing so fix passes resolve format or lint drift before commit.",
+          "note": "2026-12-15-targeted-phase-checks-run-repo-pre-commit-hooks-on.md"
+        },
+        {
+          "change_type": "changed",
+          "title": "Test reviewer culls trivial and repeated tests in every review and checks changed expectations",
+          "description": "The test reviewer now culls trivial and repeated tests in every review round, flags unbacked changes to existing expectations and wrong test boundaries; its missing-test rules are unchanged.",
+          "note": "2026-12-15-test-reviewer-culls-trivial-and-repeated-tests-in.md"
+        },
+        {
+          "change_type": "fixed",
+          "title": "The /code fork writes run notes from the caller's own launch bytes",
+          "description": "The /code fork writes run notes with phase_start.py --note-from-launch, from the caller's own bytes, not text the fork retyped.",
+          "note": "2026-12-15-the-code-fork-writes-run-notes-from-the-caller-s.md"
+        },
+        {
+          "change_type": "fixed",
+          "title": "The collapse check ignores splits that shrink after restoring moved lines",
+          "description": "A shrinking split no longer blocks landing or opens collapse issues for the source and its new file.",
+          "note": "2026-12-15-the-collapse-check-ignores-splits-that-shrink.md"
+        },
+        {
+          "change_type": "fixed",
+          "title": "Accept prior branch-exit credit on close-pass resume and refuse overlapping typed code launches",
+          "description": "Accept prior matching branch-exit review credit on an unchanged work tree in plan_edit and fork_close_pass, and refuse typed /code launches in phase_start while a same-session code fork still runs on the checkout.",
+          "note": "2026-12-16-accept-prior-branch-exit-credit-on-close-pass.md"
+        }
+      ]
     }
   ],
   "lines": [
@@ -566,6 +699,22 @@
       "line": "v1.5",
       "tags": [
         "v1.5.0"
+      ],
+      "tickets": null,
+      "withheld": false,
+      "usd": null,
+      "usd_status": "no_data",
+      "prompts": null,
+      "minutes": null,
+      "caught_before_merge": null,
+      "reached_pr_or_prod": null,
+      "escape_status": "no_data",
+      "deltas": null
+    },
+    {
+      "line": "v1.6",
+      "tags": [
+        "v1.6.0"
       ],
       "tickets": null,
       "withheld": false,

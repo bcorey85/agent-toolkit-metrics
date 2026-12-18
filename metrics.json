@@ -612,6 +612,103 @@
           "note": "2026-12-16-accept-prior-branch-exit-credit-on-close-pass.md"
         }
       ]
+    },
+    {
+      "tag": "v1.7.0",
+      "date": "2026-12-17",
+      "week": "2026-12-14",
+      "notes": [
+        {
+          "change_type": "fixed",
+          "title": "Add verifiable phase_rulings record for orchestrator-relayed user approvals",
+          "description": "Added phase_rulings.py to record and verify orchestrator-relayed user rulings per /code run, rotated rulings on fresh runs in phase_start.py, and updated /code and review-loop prose to accept verified user rulings.",
+          "note": "2026-12-16-add-verifiable-phase-rulings-record-for.md"
+        },
+        {
+          "change_type": "fixed",
+          "title": "Block wildcard-protected paths in Pi tools",
+          "description": "The Pi path guard blocks wildcard-protected files before tool execution, including nested PEM files.",
+          "note": "2026-12-16-block-wildcard-protected-paths-in-pi-tools.md"
+        },
+        {
+          "change_type": "fixed",
+          "title": "Check pre-commit in the close check environment",
+          "description": "Check applicable pre-commit runner availability before either close reviewer starts.",
+          "note": "2026-12-16-check-pre-commit-in-the-close-check-environment.md"
+        },
+        {
+          "change_type": "fixed",
+          "title": "Check tagged Pi edit targets without assuming a path argument",
+          "description": "The Pi path guard reads tagged edit targets from Hashline and refuses protected or ambiguous targets before editing.",
+          "note": "2026-12-16-check-tagged-pi-edit-targets-without-assuming-a.md"
+        },
+        {
+          "change_type": "changed",
+          "title": "Close-pass coder ticks each met Success Criteria box with evidence",
+          "description": "Both skills/code/SKILL.md and _shared/closing-phases.md now tell the close-pass coder to tick each open Success Criteria box whose check passed and write one line of evidence under it.",
+          "note": "2026-12-16-close-pass-coder-ticks-each-met-success-criteria.md"
+        },
+        {
+          "change_type": "changed",
+          "title": "Code fork in a lane hands criterion rewords to its orchestrating session",
+          "description": "A /code fork running in a lane reporting to an orchestrating session stops with a proposed criterion reword unapplied instead of recording a ruling as its own.",
+          "note": "2026-12-16-code-fork-in-a-lane-hands-criterion-rewords-to-its.md"
+        },
+        {
+          "change_type": "changed",
+          "title": "Code resume refreshes targeted evidence after plan edits and hands mechanical sweeps to main session",
+          "description": "/code resume refreshes phase evidence via full_check.py --targeted after plan edits, detects repo-wide mechanical sweeps up front for the main session, and uses plain mv in coder briefs.",
+          "note": "2026-12-16-code-resume-refreshes-targeted-evidence-after-plan.md"
+        },
+        {
+          "change_type": "fixed",
+          "title": "Honor the plan ADR decision at close cleanup",
+          "description": "Write an explicit ADR decision during spec finalization and always use guarded plan cleanup before saving done.",
+          "note": "2026-12-16-honor-the-plan-adr-decision-at-close-cleanup.md"
+        },
+        {
+          "change_type": "fixed",
+          "title": "Keep headingless ticket criteria manual",
+          "description": "Use the manual-only criteria file when a ticket lacks a criteria heading; do not repeat its manual IDs from verdict rows in the smoke checklist.",
+          "note": "2026-12-16-keep-headingless-ticket-criteria-manual.md"
+        },
+        {
+          "change_type": "fixed",
+          "title": "Keep ignored local files intact when a landing fast-forwards main",
+          "description": "Both landing commands protect ignored files during main sync. Confirmed PRs recheck the checkout after fetching.",
+          "note": "2026-12-16-keep-ignored-local-files-intact-when-a-landing.md"
+        },
+        {
+          "change_type": "fixed",
+          "title": "Notify dotfiles after publishing a toolkit release",
+          "description": "Published releases notify dotfiles to check the newest semver tag instead of waiting for a daily schedule.",
+          "note": "2026-12-16-notify-dotfiles-after-publishing-a-toolkit-release.md"
+        },
+        {
+          "change_type": "fixed",
+          "title": "Save a local close boundary for addendum review",
+          "description": "Close reports local done without requiring CI or credit; later committed changes use the saved close commit as their review base.",
+          "note": "2026-12-16-save-a-local-close-boundary-for-addendum-review.md"
+        },
+        {
+          "change_type": "fixed",
+          "title": "Stop reminding about review credit on push and PR creation",
+          "description": "Remove only the user-facing review-credit advisory from push and PR creation.",
+          "note": "2026-12-16-stop-reminding-about-review-credit-on-push-and-pr.md"
+        },
+        {
+          "change_type": "fixed",
+          "title": "Explicit-base reviews record addendum coverage",
+          "description": "Explicit-base reviews record addendum scope when the base is not proven to cover the whole branch and report the pinned commit range on either stop.",
+          "note": "2026-12-17-explicit-base-reviews-record-addendum-coverage.md"
+        },
+        {
+          "change_type": "fixed",
+          "title": "Remove the duplicate Pi Bash prompt",
+          "description": "Pi no longer shows a duplicate Bash confirmation, and unanswered permission prompts default to denial after two minutes.",
+          "note": "2026-12-17-remove-the-duplicate-pi-bash-prompt.md"
+        }
+      ]
     }
   ],
   "lines": [
@@ -715,6 +812,22 @@
       "line": "v1.6",
       "tags": [
         "v1.6.0"
+      ],
+      "tickets": null,
+      "withheld": false,
+      "usd": null,
+      "usd_status": "no_data",
+      "prompts": null,
+      "minutes": null,
+      "caught_before_merge": null,
+      "reached_pr_or_prod": null,
+      "escape_status": "no_data",
+      "deltas": null
+    },
+    {
+      "line": "v1.7",
+      "tags": [
+        "v1.7.0"
       ],
       "tickets": null,
       "withheld": false,

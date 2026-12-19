@@ -1,8 +1,8 @@
 {
-  "data_through": "2026-12-16",
+  "data_through": "2026-12-18",
   "partial": {
     "week": "2026-12-14",
-    "through": "2026-12-16"
+    "through": "2026-12-18"
   },
   "floor": 5,
   "thin_below": 10,
@@ -90,7 +90,7 @@
       "thin": false,
       "tickets": 17,
       "withheld": false,
-      "usd": 51.76,
+      "usd": 51.78,
       "usd_status": "ok",
       "prompts": 30.0,
       "minutes": 195.8,
@@ -192,14 +192,14 @@
     {
       "week": "2026-12-14",
       "thin": false,
-      "tickets": 10,
+      "tickets": 32,
       "withheld": false,
-      "usd": 19.12,
+      "usd": 41.23,
       "usd_status": "ok",
-      "prompts": 14.0,
-      "minutes": 72.6,
+      "prompts": 16.5,
+      "minutes": 84.9,
       "caught_before_merge": 0.0,
-      "reached_pr_or_prod": 0.2,
+      "reached_pr_or_prod": 0.062,
       "escape_status": "ok"
     }
   ],
@@ -818,12 +818,12 @@
       "tags": [
         "v1.4.0"
       ],
-      "tickets": 6,
+      "tickets": 10,
       "withheld": false,
-      "usd": 27.73,
+      "usd": 52.65,
       "usd_status": "ok",
-      "prompts": 24.5,
-      "minutes": 135.8,
+      "prompts": 26.5,
+      "minutes": 138.7,
       "caught_before_merge": null,
       "reached_pr_or_prod": null,
       "escape_status": "no_data",
@@ -850,15 +850,15 @@
       "tags": [
         "v1.6.0"
       ],
-      "tickets": null,
-      "withheld": false,
+      "tickets": 3,
+      "withheld": true,
       "usd": null,
-      "usd_status": "no_data",
+      "usd_status": "withheld",
       "prompts": null,
       "minutes": null,
       "caught_before_merge": null,
       "reached_pr_or_prod": null,
-      "escape_status": "no_data",
+      "escape_status": "withheld",
       "deltas": null
     },
     {
@@ -894,6 +894,6 @@
       "deltas": null
     }
   ],
-  "mixed_tickets": 0,
-  "unstamped_tickets": 4
+  "mixed_tickets": 3,
+  "unstamped_tickets": 16
 }

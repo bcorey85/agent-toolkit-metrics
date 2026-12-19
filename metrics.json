@@ -709,6 +709,43 @@
           "note": "2026-12-17-remove-the-duplicate-pi-bash-prompt.md"
         }
       ]
+    },
+    {
+      "tag": "v1.8.0",
+      "date": "2026-12-18",
+      "week": "2026-12-14",
+      "notes": [
+        {
+          "change_type": "changed",
+          "title": "Collapse adr_flow and add close-branch automated checks",
+          "description": "Collapse adr_flow.py from 907 to 744 lines, keep all 119 original ADR regression tests plus one prep regression, and add automated CLI checks for close-branch AC13, AC14, and AC3.",
+          "note": "2026-12-17-collapse-adr-flow-and-add-close-branch-automated.md"
+        },
+        {
+          "change_type": "fixed",
+          "title": "Collapse one landing attempt",
+          "description": "land_lane.py runs one landing attempt through a single object that holds its fixed inputs, with no change in behavior.",
+          "note": "2026-12-17-collapse-one-landing-attempt.md"
+        },
+        {
+          "change_type": "fixed",
+          "title": "Keep titles for pre-credit findings",
+          "description": "The escape writer records a pre-credit finding first and explains why. It then tries to save the linked title; if that fails, it keeps the finding and reports the error.",
+          "note": "2026-12-17-keep-titles-for-pre-credit-findings.md"
+        },
+        {
+          "change_type": "fixed",
+          "title": "Keep unnamed hook failures in their own checkout",
+          "description": "A branch recap ignores unnamed hook failures known to come from another checkout.",
+          "note": "2026-12-17-keep-unnamed-hook-failures-in-their-own-checkout.md"
+        },
+        {
+          "change_type": "changed",
+          "title": "The Bash safety gate reads each command through the bash parser and judges the programs it runs",
+          "description": "bash-safety-gate.sh is now a one-line shim over gates/bash_safety_gate.py. The gate reads the command with tree-sitter-bash and applies each of the 69 rules to the programs the command really runs, including commands a wrapper, xargs, find -exec, sh -c, eval, su -c, ssh or a heredoc fed to a shell hands on. Words inside quotes, heredoc bodies and comments no longer trip a rule. A command the parser cannot read is blocked in every mode. Pilot build 2's auto mode behavior is kept.",
+          "note": "2026-12-17-the-bash-safety-gate-reads-each-command-through.md"
+        }
+      ]
     }
   ],
   "lines": [
@@ -828,6 +865,22 @@
       "line": "v1.7",
       "tags": [
         "v1.7.0"
+      ],
+      "tickets": null,
+      "withheld": false,
+      "usd": null,
+      "usd_status": "no_data",
+      "prompts": null,
+      "minutes": null,
+      "caught_before_merge": null,
+      "reached_pr_or_prod": null,
+      "escape_status": "no_data",
+      "deltas": null
+    },
+    {
+      "line": "v1.8",
+      "tags": [
+        "v1.8.0"
       ],
       "tickets": null,
       "withheld": false,

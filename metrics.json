@@ -8,7 +8,7 @@
   "thin_below": 10,
   "weeks": [
     {
-      "week": "2026-10-26",
+      "week": "2026-09-07",
       "thin": false,
       "tickets": 1,
       "withheld": true,
@@ -19,97 +19,188 @@
       "caught_before_merge": null,
       "reached_pr_or_prod": null,
       "escape_status": "withheld"
+    },
+    {
+      "week": "2026-09-14",
+      "thin": false,
+      "tickets": 1,
+      "withheld": true,
+      "usd": null,
+      "usd_status": "withheld",
+      "prompts": null,
+      "minutes": null,
+      "caught_before_merge": null,
+      "reached_pr_or_prod": null,
+      "escape_status": "withheld"
+    },
+    {
+      "week": "2026-09-21",
+      "thin": true,
+      "tickets": 8,
+      "withheld": false,
+      "usd": 145.61,
+      "usd_status": "ok",
+      "prompts": 36.5,
+      "minutes": 360.5,
+      "caught_before_merge": 2.75,
+      "reached_pr_or_prod": 0.125,
+      "escape_status": "ok"
+    },
+    {
+      "week": "2026-09-28",
+      "thin": true,
+      "tickets": 7,
+      "withheld": false,
+      "usd": 121.99,
+      "usd_status": "ok",
+      "prompts": 7.0,
+      "minutes": 34.4,
+      "caught_before_merge": 1.857,
+      "reached_pr_or_prod": 0.286,
+      "escape_status": "ok"
+    },
+    {
+      "week": "2026-10-05",
+      "thin": false,
+      "tickets": 12,
+      "withheld": false,
+      "usd": 171.93,
+      "usd_status": "ok",
+      "prompts": 49.5,
+      "minutes": 177.1,
+      "caught_before_merge": 0.75,
+      "reached_pr_or_prod": 0.083,
+      "escape_status": "ok"
+    },
+    {
+      "week": "2026-10-12",
+      "thin": true,
+      "tickets": 7,
+      "withheld": false,
+      "usd": 138.31,
+      "usd_status": "ok",
+      "prompts": 34.0,
+      "minutes": 127.7,
+      "caught_before_merge": 0.857,
+      "reached_pr_or_prod": 0.286,
+      "escape_status": "ok"
+    },
+    {
+      "week": "2026-10-19",
+      "thin": false,
+      "tickets": 17,
+      "withheld": false,
+      "usd": 51.78,
+      "usd_status": "ok",
+      "prompts": 30.0,
+      "minutes": 195.8,
+      "caught_before_merge": 0.0,
+      "reached_pr_or_prod": 0.0,
+      "escape_status": "ok"
+    },
+    {
+      "week": "2026-10-26",
+      "thin": false,
+      "tickets": 10,
+      "withheld": false,
+      "usd": 33.73,
+      "usd_status": "ok",
+      "prompts": 22.0,
+      "minutes": 165.6,
+      "caught_before_merge": null,
+      "reached_pr_or_prod": null,
+      "escape_status": "no_data"
     },
     {
       "week": "2026-11-02",
       "thin": false,
-      "tickets": 0,
-      "withheld": true,
-      "usd": null,
-      "usd_status": "withheld",
-      "prompts": null,
-      "minutes": null,
-      "caught_before_merge": null,
-      "reached_pr_or_prod": null,
-      "escape_status": "withheld"
+      "tickets": 12,
+      "withheld": false,
+      "usd": 151.59,
+      "usd_status": "ok",
+      "prompts": 26.0,
+      "minutes": 148.7,
+      "caught_before_merge": 0.0,
+      "reached_pr_or_prod": 2.167,
+      "escape_status": "ok"
     },
     {
       "week": "2026-11-09",
       "thin": false,
-      "tickets": 0,
-      "withheld": true,
+      "tickets": 12,
+      "withheld": false,
       "usd": null,
-      "usd_status": "withheld",
-      "prompts": null,
-      "minutes": null,
-      "caught_before_merge": null,
-      "reached_pr_or_prod": null,
-      "escape_status": "withheld"
+      "usd_status": "unknown_model",
+      "prompts": 35.0,
+      "minutes": 134.7,
+      "caught_before_merge": 1.167,
+      "reached_pr_or_prod": 0.417,
+      "escape_status": "ok"
     },
     {
       "week": "2026-11-16",
       "thin": false,
-      "tickets": 0,
-      "withheld": true,
-      "usd": null,
-      "usd_status": "withheld",
-      "prompts": null,
-      "minutes": null,
-      "caught_before_merge": null,
-      "reached_pr_or_prod": null,
-      "escape_status": "withheld"
+      "tickets": 19,
+      "withheld": false,
+      "usd": 63.79,
+      "usd_status": "ok",
+      "prompts": 10.0,
+      "minutes": 49.5,
+      "caught_before_merge": 0.842,
+      "reached_pr_or_prod": 0.684,
+      "escape_status": "ok"
     },
     {
       "week": "2026-11-23",
-      "thin": false,
-      "tickets": 0,
-      "withheld": true,
-      "usd": null,
-      "usd_status": "withheld",
-      "prompts": null,
-      "minutes": null,
-      "caught_before_merge": null,
-      "reached_pr_or_prod": null,
-      "escape_status": "withheld"
+      "thin": true,
+      "tickets": 8,
+      "withheld": false,
+      "usd": 208.95,
+      "usd_status": "ok",
+      "prompts": 32.5,
+      "minutes": 196.0,
+      "caught_before_merge": 1.75,
+      "reached_pr_or_prod": 2.5,
+      "escape_status": "ok"
     },
     {
       "week": "2026-11-30",
       "thin": false,
-      "tickets": 0,
-      "withheld": true,
-      "usd": null,
-      "usd_status": "withheld",
-      "prompts": null,
-      "minutes": null,
-      "caught_before_merge": null,
-      "reached_pr_or_prod": null,
-      "escape_status": "withheld"
+      "tickets": 24,
+      "withheld": false,
+      "usd": 60.23,
+      "usd_status": "ok",
+      "prompts": 14.5,
+      "minutes": 60.6,
+      "caught_before_merge": 0.208,
+      "reached_pr_or_prod": 0.542,
+      "escape_status": "ok"
     },
     {
       "week": "2026-12-07",
       "thin": false,
-      "tickets": 0,
-      "withheld": true,
-      "usd": null,
-      "usd_status": "withheld",
-      "prompts": null,
-      "minutes": null,
-      "caught_before_merge": null,
-      "reached_pr_or_prod": null,
-      "escape_status": "withheld"
+      "tickets": 15,
+      "withheld": false,
+      "usd": 104.42,
+      "usd_status": "ok",
+      "prompts": 50.0,
+      "minutes": 192.8,
+      "caught_before_merge": 0.267,
+      "reached_pr_or_prod": 0.133,
+      "escape_status": "ok"
     },
     {
       "week": "2026-12-14",
       "thin": false,
-      "tickets": 1,
-      "withheld": true,
-      "usd": null,
-      "usd_status": "withheld",
-      "prompts": null,
-      "minutes": null,
-      "caught_before_merge": null,
-      "reached_pr_or_prod": null,
-      "escape_status": "withheld"
+      "tickets": 32,
+      "withheld": false,
+      "usd": 41.23,
+      "usd_status": "ok",
+      "prompts": 16.5,
+      "minutes": 84.9,
+      "caught_before_merge": 0.0,
+      "reached_pr_or_prod": 0.062,
+      "escape_status": "ok"
     }
   ],
   "releases": [
@@ -655,6 +746,271 @@
           "note": "2026-12-17-the-bash-safety-gate-reads-each-command-through.md"
         }
       ]
+    },
+    {
+      "tag": "v1.9.0",
+      "date": "2026-12-20",
+      "week": "2026-12-14",
+      "notes": [
+        {
+          "change_type": "changed",
+          "title": "Ask formatting moves to a display file the global rules load",
+          "description": "The marker format for asks to the user moves from the global CLAUDE.md into display.md, loaded by one @ line; the eng-spec decision walk points to it instead of restating it.",
+          "note": "2026-12-18-ask-formatting-moves-to-a-display-file-the-global.md"
+        },
+        {
+          "change_type": "fixed",
+          "title": "Code reviewer rubric keeps the protected-existence exception",
+          "description": "The condensed code-reviewer rubric grades a bare key, count or existence signal as core:S2 only when the facts do not protect existence, matching severity-core.",
+          "note": "2026-12-18-code-reviewer-rubric-keeps-the-protected-existence.md"
+        },
+        {
+          "change_type": "added",
+          "title": "Coder gives every failure or missing-data branch a result its caller can act on",
+          "description": "A coder-core bullet makes the coder deny on a missing guard row, report an outage as retryable, surface a failed read as a failure and check an error payload before use, and stay permissive only where the contract says absence means it.",
+          "note": "2026-12-18-coder-gives-every-failure-or-missing-data-branch-a.md"
+        },
+        {
+          "change_type": "fixed",
+          "title": "Global rules stop saying push_branch.py checks review credit",
+          "description": "The global CLAUDE.md push line no longer says push_branch.py checks review credit, which it does not do.",
+          "note": "2026-12-18-global-rules-stop-saying-push-branch-py-checks.md"
+        },
+        {
+          "change_type": "fixed",
+          "title": "Stage runs without staging when asked only what to read",
+          "description": "Stage adds --no-stage when the user only asks what to read, so a reading-order request leaves the index untouched.",
+          "note": "2026-12-18-stage-runs-without-staging-when-asked-only-what-to.md"
+        },
+        {
+          "change_type": "fixed",
+          "title": "A /code phase stops before its review on unnamed dependency or many unnamed files",
+          "description": "A /code phase stops before its review when it changed an unnamed dependency file or more than 20 unnamed tracked files.",
+          "note": "2026-12-19-a-code-phase-stops-before-its-review-on-unnamed.md"
+        },
+        {
+          "change_type": "changed",
+          "title": "A lane whose orchestrating session ended asks the user to re-point it",
+          "description": "The lane brief tells a lane whose orchestrating session ended to ask the user in its own pane for a live session and run the printed lanes.py set-orchestrator line.",
+          "note": "2026-12-19-a-lane-whose-orchestrating-session-ended-asks-the.md"
+        },
+        {
+          "change_type": "fixed",
+          "title": "A split criterion needs a nonblank sign-off on every override",
+          "description": "The plan verifier reports a gap for a blank override even when a signed part comes first.",
+          "note": "2026-12-19-a-split-criterion-needs-a-nonblank-sign-off-on.md"
+        },
+        {
+          "change_type": "added",
+          "title": "Append-jsonl-row accepts a finding_text row type",
+          "description": "append-jsonl-row accepts a finding_text row type and writes it to finding-text.jsonl.",
+          "note": "2026-12-19-append-jsonl-row-accepts-a-finding-text-row-type.md"
+        },
+        {
+          "change_type": "security",
+          "title": "Ask before every ssh, scp, sftp and rsync command",
+          "description": "Claude Code now asks before every ssh, scp, sftp and rsync command, in auto mode too, through permissions.ask entries in settings.json.",
+          "note": "2026-12-19-ask-before-every-ssh-scp-sftp-and-rsync-command.md"
+        },
+        {
+          "change_type": "changed",
+          "title": "Coder validates outside input once, trims its diff and keeps tiny helpers inline",
+          "description": "Four coder lines together cut bloat under stress: the backend rule validates outside input once and never re-checks a validated field, coder-core adds a trim step before hand-back, D1 limits payload checks to outside data and trusts upstream validation, and the coder's helper rule keeps one- or two-line expressions inline.",
+          "note": "2026-12-19-coder-validates-outside-input-once-trims-its-diff.md"
+        },
+        {
+          "change_type": "changed",
+          "title": "Collapse coder_gate.py and split coder-gate and gate-commands tests",
+          "description": "Extract coder_gate outcome classification and command-refusal helpers into lib modules and split the over-limit coder-gate and gate-commands test files.",
+          "note": "2026-12-19-collapse-coder-gate-py-and-split-coder-gate-and.md"
+        },
+        {
+          "change_type": "changed",
+          "title": "Collapse fork_children.py and check_discovery.py",
+          "description": "Collapse accumulated patches in code/fork_children.py (#835) and code/check_discovery.py (#837) into unified abstractions while keeping all external contracts intact.",
+          "note": "2026-12-19-collapse-fork-children-py-and-check-discovery-py.md"
+        },
+        {
+          "change_type": "fixed",
+          "title": "Collapse lib/transcript_pages.py and lib/ask_outcome_words.py",
+          "description": "Split lib/transcript_pages.py (903 -> 651 lines) into page_text.py (256 lines, stdlib only), transcript_rows.py (81 lines), and transcript_pages.py; updated 8 callers to direct imports and updated scripts/CLAUDE.md (#833). Deleted 7 dead constants from lib/ask_outcome_words.py (20 -> 4 lines), leaving only ACCEPTED and REJECTED (#838).",
+          "note": "2026-12-19-collapse-lib-transcript-pages-py-and-lib-ask.md"
+        },
+        {
+          "change_type": "changed",
+          "title": "Collapse session_registry, human_turn_lookup, and lane_status",
+          "description": "Collapse session_registry.py, human_turn_lookup.py, and lane_status.py around LiveRegistry and LaneGitView (#836, #839).",
+          "note": "2026-12-19-collapse-session-registry-human-turn-lookup-and.md"
+        },
+        {
+          "change_type": "fixed",
+          "title": "eng-spec 6b finding-row template omits line=0 with file=unlocated",
+          "description": "Remove line=0 from the eng-spec 6b-review finding-row command template when file=unlocated is passed.",
+          "note": "2026-12-19-eng-spec-6b-finding-row-template-omits-line-0-with.md"
+        },
+        {
+          "change_type": "fixed",
+          "title": "Fix churn resets at a Collapse commit",
+          "description": "fix_churn resets a file's fix count at a Collapse commit, not only at a collapse/ merge.",
+          "note": "2026-12-19-fix-churn-resets-at-a-collapse-commit.md"
+        },
+        {
+          "change_type": "removed",
+          "title": "Log_escape stops writing its pre-credit escape_text title row",
+          "description": "log_escape no longer writes its own pre-credit escape_text title row.",
+          "note": "2026-12-19-log-escape-stops-writing-its-pre-credit-escape.md"
+        },
+        {
+          "change_type": "added",
+          "title": "Log-review-finding writes a companion finding_text row",
+          "description": "log-review-finding writes one finding_text row, with the finding's full text, beside each finding row that carries desc.",
+          "note": "2026-12-19-log-review-finding-writes-a-companion-finding-text.md"
+        },
+        {
+          "change_type": "security",
+          "title": "Require a Pi Bash safety decision",
+          "description": "Pi blocks Bash tool calls when its required safety check fails or requests unattended confirmation.",
+          "note": "2026-12-19-require-a-pi-bash-safety-decision.md"
+        },
+        {
+          "change_type": "changed",
+          "title": "Run headless review transitions in process and resolve completion once",
+          "description": "The review driver calls the core directly. Phase and wait now make one decision about the driver result.",
+          "note": "2026-12-19-run-headless-review-transitions-in-process-and.md"
+        },
+        {
+          "change_type": "changed",
+          "title": "Separate the phase base from run identity and share launch ordering",
+          "description": "Phase start selects its snapshot independently of note ownership and uses one ordering rule for typed and Skill launches.",
+          "note": "2026-12-19-separate-the-phase-base-from-run-identity-and.md"
+        },
+        {
+          "change_type": "changed",
+          "title": "Share loop-end and telemetry writers between escape logging and review",
+          "description": "Both escape commands use one operation. Pre-credit findings honor the review logger override without truncating errors.",
+          "note": "2026-12-19-share-loop-end-and-telemetry-writers-between.md"
+        },
+        {
+          "change_type": "changed",
+          "title": "Share normalized function shapes and multiset scoring across refactor detectors",
+          "description": "The refactor catalog and helper hints share a score, and four language extractors share one function record.",
+          "note": "2026-12-19-share-normalized-function-shapes-and-multiset.md"
+        },
+        {
+          "change_type": "changed",
+          "title": "Share transcript rows across hillclimb anchors and waste",
+          "description": "Hillclimb finds anchors and waste in the same snapshot and checks items in their saved order.",
+          "note": "2026-12-19-share-transcript-rows-across-hillclimb-anchors-and.md"
+        },
+        {
+          "change_type": "fixed",
+          "title": "Stage keeps lockfile rewrites in human review",
+          "description": "A changed manifest no longer makes a lockfile rewrite safe to stage without review.",
+          "note": "2026-12-19-stage-keeps-lockfile-rewrites-in-human-review.md"
+        },
+        {
+          "change_type": "fixed",
+          "title": "Targeted checks distinguish pytest runs from mentions and run hooks last",
+          "description": "The phase gate derives Django tests when a verification command only mentions pytest. Targeted review runs pre-commit last without counting hooks as tests.",
+          "note": "2026-12-19-targeted-checks-distinguish-pytest-runs-from.md"
+        },
+        {
+          "change_type": "fixed",
+          "title": "Targeted checks omit deleted files from linters and per-file commands",
+          "description": "Targeted checks filter deleted and missing files out of placeholder expansion and per-file targeted commands.",
+          "note": "2026-12-19-targeted-checks-omit-deleted-files-from-linters.md"
+        },
+        {
+          "change_type": "fixed",
+          "title": "The /code gate accepts the repo's declared quality check as written",
+          "description": "coder_gate.py set accepts the repo's declared quality check as written, and gate_commands.py prints a phase-listed command equal to it.",
+          "note": "2026-12-19-the-code-gate-accepts-the-repo-s-declared-quality.md"
+        },
+        {
+          "change_type": "fixed",
+          "title": "The /code refusal for an ended orchestrating session names the re-point command",
+          "description": "phase_start.py's refusal for a lane whose orchestrating session ended says so and prints the lanes.py set-orchestrator command.",
+          "note": "2026-12-19-the-code-refusal-for-an-ended-orchestrating.md"
+        },
+        {
+          "change_type": "removed",
+          "title": "The global three-attempts line is cut",
+          "description": "The global CLAUDE.md loses 'Any failing approach: max 3 attempts, then stop and ask.': it showed no effect on the main session (J2) or on a Sonnet coder (J2c), both of which stop within two or three failures without it.",
+          "note": "2026-12-19-the-global-three-attempts-line-is-cut.md"
+        },
+        {
+          "change_type": "fixed",
+          "title": "Three callers pass the full finding text to the logger",
+          "description": "The review driver, the plan-verifier and log_escape pass a finding's full text to the logger.",
+          "note": "2026-12-19-three-callers-pass-the-full-finding-text-to-the.md"
+        },
+        {
+          "change_type": "fixed",
+          "title": "Turn-end rule 1 detects exempt tracker, worktree and live-session asks from one table",
+          "description": "Turn-end rule 1 now shares one EXEMPT_ASKS table between its detector and block message, and lets through tracker ticket edits, broader worktree creation asks, and closing another live session holding the checkout.",
+          "note": "2026-12-19-turn-end-rule-1-detects-exempt-tracker-worktree.md"
+        },
+        {
+          "change_type": "removed",
+          "title": "Two rule lines with no measured lift are cut: orchestration's trust-framework line and the code-reviewer's no-praise-sections line",
+          "description": "orchestration.md loses 'Trust framework guarantees', which showed no lift in trials O1 and T1 and once stopped a needed second look; code-reviewer.md loses the no Positive Observations or Recommendations line, which added nothing on ordinary tasks and refused sections a task asked for.",
+          "note": "2026-12-19-two-rule-lines-with-no-measured-lift-are-cut.md"
+        },
+        {
+          "change_type": "fixed",
+          "title": "Ignore fenced phase examples and align refactor\u2019s ignored-plan fallback with validation",
+          "description": "Tick ignores fenced examples, and branch-prep uses folder validation's selector when it falls back to an ignored task folder.",
+          "note": "2026-12-19-use-the-same-plan-for-phase-ticks-refactor-and.md"
+        },
+        {
+          "change_type": "fixed",
+          "title": "Verify user-approved rule renames",
+          "description": "The rule-meter check recognizes an explicitly approved rename of an unchanged path-scoped rule, without treating missing metrics as proof.",
+          "note": "2026-12-19-verify-user-approved-rule-renames.md"
+        },
+        {
+          "change_type": "changed",
+          "title": "Write lane scratch in code-phase",
+          "description": "A lane puts scratch output in its worktree's run folder before research, leaving the plan folder for guarded cleanup.",
+          "note": "2026-12-19-write-lane-scratch-in-code-phase.md"
+        },
+        {
+          "change_type": "changed",
+          "title": "Audit review reads finding text rows, newest per finding id",
+          "description": "/audit review lists finding_text rows in finding-text.jsonl as one of its inputs, joined to review_finding rows by finding_id, newest row per id.",
+          "note": "2026-12-20-audit-review-reads-finding-text-rows-newest-per.md"
+        },
+        {
+          "change_type": "changed",
+          "title": "Eng-spec plan review finding rows send the reviewer's text",
+          "description": "The first finding row of each plan-reviewer finding passes the finding's full text through a quoted heredoc on desc=-.",
+          "note": "2026-12-20-eng-spec-plan-review-finding-rows-send-the.md"
+        },
+        {
+          "change_type": "changed",
+          "title": "Refactor finder finding rows send the finder's text",
+          "description": "The first finding row of each refactor finder finding passes the finding's full text through a quoted heredoc on desc=-.",
+          "note": "2026-12-20-refactor-finder-finding-rows-send-the-finder-s.md"
+        },
+        {
+          "change_type": "changed",
+          "title": "Review loop finding rows send the reviewer's text",
+          "description": "The first finding row of each review-loop finding passes the finding's full text through a quoted heredoc on desc=-.",
+          "note": "2026-12-20-review-loop-finding-rows-send-the-reviewer-s-text.md"
+        },
+        {
+          "change_type": "changed",
+          "title": "Test-audit finding rows send the auditor's text",
+          "description": "The first finding row of each test-audit finding passes the finding's full text through a quoted heredoc on desc=-.",
+          "note": "2026-12-20-test-audit-finding-rows-send-the-auditor-s-text.md"
+        },
+        {
+          "change_type": "removed",
+          "title": "The coder's failing-test-first line is cut",
+          "description": "Coder-core loses its failing-test-first bullet: without it a Sonnet coder fixed every bug and tested every warranted fix as often as with it (#843); only the order of work changed.",
+          "note": "2026-12-20-the-coder-s-failing-test-first-line-is-cut.md"
+        }
+      ]
     }
   ],
   "lines": [
@@ -790,6 +1146,22 @@
       "line": "v1.8",
       "tags": [
         "v1.8.0"
+      ],
+      "tickets": null,
+      "withheld": false,
+      "usd": null,
+      "usd_status": "no_data",
+      "prompts": null,
+      "minutes": null,
+      "caught_before_merge": null,
+      "reached_pr_or_prod": null,
+      "escape_status": "no_data",
+      "deltas": null
+    },
+    {
+      "line": "v1.9",
+      "tags": [
+        "v1.9.0"
       ],
       "tickets": null,
       "withheld": false,

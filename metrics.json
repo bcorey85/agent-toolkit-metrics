@@ -201,6 +201,19 @@
       "caught_before_merge": 0.0,
       "reached_pr_or_prod": 0.062,
       "escape_status": "ok"
+    },
+    {
+      "week": "2026-12-21",
+      "thin": false,
+      "tickets": null,
+      "withheld": false,
+      "usd": null,
+      "usd_status": "no_data",
+      "prompts": null,
+      "minutes": null,
+      "caught_before_merge": null,
+      "reached_pr_or_prod": null,
+      "escape_status": "no_data"
     }
   ],
   "releases": [
@@ -1011,6 +1024,171 @@
           "note": "2026-12-20-the-coder-s-failing-test-first-line-is-cut.md"
         }
       ]
+    },
+    {
+      "tag": "v1.10.0",
+      "date": "2026-12-21",
+      "week": "2026-12-21",
+      "notes": [
+        {
+          "change_type": "fixed",
+          "title": "Derive gate variables and Django options from the selected command",
+          "description": "Plan-derived gate variables come only from selected Automated Verification commands. Changed-test Django runs keep options from the test step, not from later commands.",
+          "note": "2026-12-19-derive-gate-variables-and-django-options-from-the.md"
+        },
+        {
+          "change_type": "removed",
+          "title": "A code phase runs no per-phase test-reviewer",
+          "description": "A /code phase's review loop runs no reviewer and goes straight to the targeted check; the per-phase Sonnet test-reviewer is cut, and the branch-end test-reviewer in /close-branch stays.",
+          "note": "2026-12-20-a-code-phase-runs-no-per-phase-test-reviewer.md"
+        },
+        {
+          "change_type": "fixed",
+          "title": "Drop duplicate plan-format preamble and cap coder-core fallback read",
+          "description": "Removes four unparsed duplicate intro headings from plan-format.md while keeping Phase Status hoisted at the top of spec-template.md, and stops coder-core fallback reads before Plan Deviations.",
+          "note": "2026-12-20-drop-duplicate-plan-format-preamble-and-cap-coder.md"
+        },
+        {
+          "change_type": "fixed",
+          "title": "Fix targeted checks, CI phase evidence, resume mtime, and plan-less verifier credit",
+          "description": "Accept green CI for deferred targeted phase checks, preserve phase.json mtime on unchanged resume, rebase Django and Ruff paths from wrapper working directories, and record plan-less GitHub issue verifier credit without writing 00-ticket.md.",
+          "note": "2026-12-20-fix-targeted-checks-ci-phase-evidence-resume-mtime.md"
+        },
+        {
+          "change_type": "changed",
+          "title": "Hillclimb checks page credit once and tracks compaction by row",
+          "description": "Hillclimb checks each page from one set of prints and quotes. The waste reader uses distinct requests and the last accepted compaction row instead of parallel counters.",
+          "note": "2026-12-20-hillclimb-checks-page-credit-once-and-tracks.md"
+        },
+        {
+          "change_type": "changed",
+          "title": "Pass GitHub issues directly as close-branch criteria without 00-ticket.md",
+          "description": "Update close-branch procedure to pass GitHub issue refs directly as criteria without writing 00-ticket.md.",
+          "note": "2026-12-20-pass-github-issues-directly-as-close-branch.md"
+        },
+        {
+          "change_type": "fixed",
+          "title": "Permission-question gate narrows tracker and session asks and passes refused-step approvals",
+          "description": "The permission-question gate no longer passes a local ask that only names an issue or a session, and passes an ask to approve a step a hook or the auto-mode check refused.",
+          "note": "2026-12-20-permission-question-gate-narrows-tracker-and.md"
+        },
+        {
+          "change_type": "changed",
+          "title": "Resolve headless review rounds and phase checkpoints once",
+          "description": "Headless reviews use the saved roster on resume when present; otherwise they derive it from the saved diff, round number and scope. Split lens text comes from the saved diff. Reviews validate findings at entry and use one launch target. Phase handoff checkpoints returned stages and reads one registry snapshot for a refusal.",
+          "note": "2026-12-20-resolve-headless-review-rounds-and-phase.md"
+        },
+        {
+          "change_type": "fixed",
+          "title": "Resolve short base shas in loop_credit record-phase",
+          "description": "Resolve abbreviated --base refs in loop_credit.py record-phase instead of failing with no clean review.",
+          "note": "2026-12-20-resolve-short-base-shas-in-loop-credit-record.md"
+        },
+        {
+          "change_type": "changed",
+          "title": "Route Gemini security checks through one mode table",
+          "description": "The Gemini adapter selects the input preparer and gate from the same table that validates the mode.",
+          "note": "2026-12-20-route-gemini-security-checks-through-one-mode.md"
+        },
+        {
+          "change_type": "fixed",
+          "title": "Separate PR observations from permission to land",
+          "description": "Landing distinguishes open PRs from confirmed merges. The merge gate keeps its existing recording points.",
+          "note": "2026-12-20-separate-pr-observations-from-permission-to-land.md"
+        },
+        {
+          "change_type": "fixed",
+          "title": "Share verification decisions across gates and receipts",
+          "description": "Verification keeps one added-path inventory, one directory-placement rule shared by check scope and receipts, ordered Cargo arguments and one local entry filter. Stored fingerprints and check selection stay the same.",
+          "note": "2026-12-20-share-verification-decisions-across-gates-and.md"
+        }
+      ]
+    },
+    {
+      "tag": "v1.11.0",
+      "date": "2026-12-21",
+      "week": "2026-12-21",
+      "notes": [
+        {
+          "change_type": "added",
+          "title": "Add /reflect to audit a branch against ENGINEERING.md",
+          "description": "A new user-invoked /reflect skill reads ~/agent-evals/ENGINEERING.md and reports where the current branch's changes break it, with the line, the quoted principle, the cost to a reader and the smallest fix. It edits no file.",
+          "note": "2026-12-20-add-reflect-to-audit-a-branch-against-engineering.md"
+        },
+        {
+          "change_type": "fixed",
+          "title": "branch_facts skips missing unwritten top-level session transcripts in turn mode",
+          "description": "branch_facts.py turn mode skips missing unwritten transcripts at offset 0 with no pending bytes for top-level sessions as well as subagents.",
+          "note": "2026-12-20-branch-facts-skips-missing-unwritten-top-level.md"
+        },
+        {
+          "change_type": "fixed",
+          "title": "Coder gate passes --force-exclude to ruff check on explicit paths",
+          "description": "gate_commands.py adds --force-exclude when building ruff check with explicit {files:.py} paths so repo exclusion rules apply to generated migrations.",
+          "note": "2026-12-20-coder-gate-passes-force-exclude-to-ruff-check-on.md"
+        },
+        {
+          "change_type": "fixed",
+          "title": "loop_credit validates reason codes separately and emits parseable multi-reviewer credit commands",
+          "description": "loop_credit.py record-phase distinguishes invalid --reason values from missing targeted evidence using CREDITED_REASONS, and loop_credit.py record emits a shlex-joined credit_command with separate reviewer arguments.",
+          "note": "2026-12-20-loop-credit-validates-reason-codes-separately-and.md"
+        },
+        {
+          "change_type": "fixed",
+          "title": "Preflight blocks feature push to trunkless remote and push_branch refreshes origin HEAD",
+          "description": "git_preflight --push refuses a brand-new feature branch push when the remote has no trunk branch, and push_branch refreshes refs/remotes/origin/HEAD before its remote default-branch check.",
+          "note": "2026-12-20-preflight-blocks-feature-push-to-trunkless-remote.md"
+        },
+        {
+          "change_type": "changed",
+          "title": "The code-reviewer reviews behavior only; the smell-reviewer owns structure, comments, repo rules and unasked files",
+          "description": "The code-reviewer drops its structure step, comment check, written-repo-rule check and unasked-file check, and the smell-reviewer takes all four with its own CLAUDE.md read; the review loop sends the smell-reviewer beside every first code review outside branch-exit, and /peer-review sends it too.",
+          "note": "2026-12-20-the-code-reviewer-reviews-behavior-only-the-smell.md"
+        },
+        {
+          "change_type": "changed",
+          "title": "Review loop passes reason code to record-phase and reads credit_command from JSON",
+          "description": "review-loop.md specifies the loop reason code for loop_credit.py record-phase and reads credit_command from loop_credit.py record JSON instead of hand-assembling it.",
+          "note": "2026-12-21-review-loop-passes-reason-code-to-record-phase-and.md"
+        },
+        {
+          "change_type": "changed",
+          "title": "Test-reviewer v2 folds test-intent in, runs every branch exit on Opus, and makes culls must-fix",
+          "description": "The test-reviewer becomes one Opus seat that runs the intent audit first, with a per-test cull ledger, then the coverage review; test-intent-reviewer is deleted; /close-branch's review loop sends it at every branch exit with scope: cull; every cull is must-fix.",
+          "note": "2026-12-21-test-reviewer-v2-folds-test-intent-in-and-makes.md"
+        }
+      ]
+    },
+    {
+      "tag": "v1.12.0",
+      "date": "2026-12-21",
+      "week": "2026-12-21",
+      "notes": [
+        {
+          "change_type": "fixed",
+          "title": "Hillclimb excludes its own reader transcripts and review brief drops dead phase lines",
+          "description": "Hillclimb check and list --run exclude the run's own reader subagents and subagents whose first conversation row is after until; reviewer_brief drops dead phase lines.",
+          "note": "2026-12-20-hillclimb-excludes-its-own-reader-transcripts-and.md"
+        },
+        {
+          "change_type": "changed",
+          "title": "Docs and domain-language reviewers run on the shared reviewer core",
+          "description": "The docs reviewer takes the shared core with #892's C (no restraint essay, no leave-it-out rule), and the domain-language reviewer becomes the shared core plus a domain-language duty pack, so every diff reviewer runs on one core.",
+          "note": "2026-12-21-docs-and-domain-language-reviewers-run-on-the.md"
+        },
+        {
+          "change_type": "changed",
+          "title": "reflect: name a generic section in its skip example",
+          "description": "The /reflect skip example said the Vue sections; ENGINEERING.md no longer has any, so the example now names the UI sections in a repo with no frontend.",
+          "note": "2026-12-21-reflect-name-a-generic-section-in-its-skip-example.md"
+        },
+        {
+          "change_type": "changed",
+          "title": "Reviewer core and packs ship: code, smell and docs reviewers share one core with one duty pack each",
+          "description": "The code, smell and docs reviewers become one shared reviewer core plus one duty pack each, with #892's three fixes: the smell pack reads CLAUDE.md/AGENTS.md, the code pack traces each copy of changed state, and the core has no restraint essay or leave-it-out rule.",
+          "note": "2026-12-21-reviewer-core-and-packs-ship-code-smell-and-docs.md"
+        }
+      ]
     }
   ],
   "lines": [
@@ -1162,6 +1340,54 @@
       "line": "v1.9",
       "tags": [
         "v1.9.0"
+      ],
+      "tickets": null,
+      "withheld": false,
+      "usd": null,
+      "usd_status": "no_data",
+      "prompts": null,
+      "minutes": null,
+      "caught_before_merge": null,
+      "reached_pr_or_prod": null,
+      "escape_status": "no_data",
+      "deltas": null
+    },
+    {
+      "line": "v1.10",
+      "tags": [
+        "v1.10.0"
+      ],
+      "tickets": null,
+      "withheld": false,
+      "usd": null,
+      "usd_status": "no_data",
+      "prompts": null,
+      "minutes": null,
+      "caught_before_merge": null,
+      "reached_pr_or_prod": null,
+      "escape_status": "no_data",
+      "deltas": null
+    },
+    {
+      "line": "v1.11",
+      "tags": [
+        "v1.11.0"
+      ],
+      "tickets": null,
+      "withheld": false,
+      "usd": null,
+      "usd_status": "no_data",
+      "prompts": null,
+      "minutes": null,
+      "caught_before_merge": null,
+      "reached_pr_or_prod": null,
+      "escape_status": "no_data",
+      "deltas": null
+    },
+    {
+      "line": "v1.12",
+      "tags": [
+        "v1.12.0"
       ],
       "tickets": null,
       "withheld": false,

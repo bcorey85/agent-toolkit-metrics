@@ -1189,6 +1189,152 @@
           "note": "2026-12-21-reviewer-core-and-packs-ship-code-smell-and-docs.md"
         }
       ]
+    },
+    {
+      "tag": "v1.12.1",
+      "date": "2026-12-21",
+      "week": "2026-12-21",
+      "notes": [
+        {
+          "change_type": "fixed",
+          "title": "A phase with no reviewer ticks from its targeted-check evidence, with no review-credit call",
+          "description": "plan_edit.py tick accepts a phase when its targeted check passed on the current tree; loop_credit.py record-phase and the targeted-review.json marker are deleted.",
+          "note": "2026-12-21-a-phase-with-no-reviewer-ticks-from-its-targeted-check.md"
+        },
+        {
+          "change_type": "fixed",
+          "title": "A test artifact the base run also creates no longer voids the receipt",
+          "description": "A green targeted test step whose only change is new files the same command creates on the base commit has them removed and recorded as base_artifacts.",
+          "note": "2026-12-21-a-test-artifact-the-base-run-also-creates-no-longer-voids.md"
+        },
+        {
+          "change_type": "fixed",
+          "title": "Check commands take the env words of the declared quality check",
+          "description": "Targeted checks, the coder gate and the full check get the NAME=value words that lead any && step of the repo's declared quality check.",
+          "note": "2026-12-21-check-commands-take-the-env-words-of-the-declared.md"
+        },
+        {
+          "change_type": "fixed",
+          "title": "Agent config files that tools rewrite at runtime are committed in the tools' own form or ignored, so the release checkout stays clean",
+          "description": "The hcom and herdr hooks the tools installed into the agy config are committed with no $HOME path, hcom_once.py is tracked, pi's settings.json is committed in pi's own layout, and pi's crash log and herdr's pi extension are ignored.",
+          "note": "2026-12-21-runtime-config-drift-committed-and-ignored.md"
+        }
+      ]
+    },
+    {
+      "tag": "v1.13.0",
+      "date": "2026-12-22",
+      "week": "2026-12-21",
+      "notes": [
+        {
+          "change_type": "changed",
+          "title": "A check with no result exits 3",
+          "description": "A targeted check that times out or is stopped exits 3, never as a failed check, and leaves no suite running.",
+          "note": "2026-12-21-a-check-with-no-result-exits-3.md"
+        },
+        {
+          "change_type": "changed",
+          "title": "A denied hand-back retries its failing tests first",
+          "description": "After a denial the hand-back gate runs the failed tests before any stored command.",
+          "note": "2026-12-21-a-denied-hand-back-retries-its-failing-tests-first.md"
+        },
+        {
+          "change_type": "added",
+          "title": "A long targeted check can be waited on",
+          "description": "code_wait.py check starts a targeted check in the background, joins or restarts it, and waits on it across Bash calls.",
+          "note": "2026-12-21-a-long-targeted-check-can-be-waited-on.md"
+        },
+        {
+          "change_type": "changed",
+          "title": "Collapse hillclimb_reads.py and split its tests",
+          "description": "Collapse hillclimb_reads.py below 800 lines by unifying read-log lookup, run-item sync, and moment validation into their existing lib owners, and split test_hillclimb_reads.py by behavior.",
+          "note": "2026-12-21-collapse-hillclimb-reads-py-and-split-its-tests.md"
+        },
+        {
+          "change_type": "fixed",
+          "title": "Deferred-to-CI phase refusals name commit, push, CI wait and tick",
+          "description": "When targeted phase checks are deferred to CI, plan_edit.py tick and review_driver.py name commit, push, wait for green CI, and tick instead of suggesting a targeted rerun.",
+          "note": "2026-12-21-deferred-to-ci-phase-refusals-name-commit-push-ci.md"
+        },
+        {
+          "change_type": "added",
+          "title": "Fallback script writes run-folder stop files in bare-layout worktrees",
+          "description": "Add scripts/code/write_stop.py as a Write fallback for bare-layout worktrees, sharing resume_review_gate.stop_write_deny_reason with fork_write_scope.py.",
+          "note": "2026-12-21-fallback-script-writes-run-folder-stop-files-in.md"
+        },
+        {
+          "change_type": "fixed",
+          "title": "Log all deferred close-branch findings and fix deferred_findings.py",
+          "description": "Close-branch Step 5 now logs all Step 3 deferred findings, deferred_findings.py deduplicates by newest finding_id and joins finding-text.jsonl descriptions, and Step 6 replaces phantom follow-up prose with honest Deferred findings plus an optional prompt.",
+          "note": "2026-12-21-log-all-deferred-close-branch-findings-and-fix.md"
+        },
+        {
+          "change_type": "fixed",
+          "title": "Match gate lint and format checks to repo pin and declared lint command",
+          "description": "Skip pre-commit fallback ruff format --check with a printed warning when no local Ruff matches the repo pin, and honor repo lint scripts, Makefile lint targets, and plan-listed lint commands in gate_commands.py and check_discovery.py.",
+          "note": "2026-12-21-match-gate-lint-and-format-checks-to-repo-pin-and.md"
+        },
+        {
+          "change_type": "fixed",
+          "title": "merge_gate refuses a prompt change that strands a rule-meter scenario",
+          "description": "The merge gate runs agent-evals' rule text check on a prompt change and refuses the branch that strands a rule-meter scenario; a direct land_lane run prints it and goes on.",
+          "note": "2026-12-21-merge-gate-refuses-a-prompt-change-that-strands-a.md"
+        },
+        {
+          "change_type": "changed",
+          "title": "One home for the severity rules: the reviewer core",
+          "description": "The severity rules live only in the reviewer core and packs: severity-core.md and severity-packs/ are deleted, and the label check, /peer-review and every skill that grades a finding read the reviewer files.",
+          "note": "2026-12-21-one-home-for-the-severity-rules-the-reviewer-core.md"
+        },
+        {
+          "change_type": "fixed",
+          "title": "Resume review gate accepts close-review-loop.md",
+          "description": "Accept close-review-loop.md in resume_review_gate, rename record_phase_result to require_phase_evidence, and drop stale phase-credit wording from code/SKILL.md.",
+          "note": "2026-12-21-resume-review-gate-accepts-close-review-loop-md.md"
+        },
+        {
+          "change_type": "added",
+          "title": "Save answered /cc questions to a private learning log with spaced repetition",
+          "description": "Answered /cc questions are distilled into language/framework concepts and appended to a private XDG JSONL learning log via learning_log.py, which provides weekly digests and SM-2 spaced-repetition self-quiz commands.",
+          "note": "2026-12-21-save-answered-cc-questions-to-a-private-learning.md"
+        },
+        {
+          "change_type": "changed",
+          "title": "Shared reviewer core cut from 2,207 to 1,422 words",
+          "description": "The core shared by the code, smell, docs, test and domain-language reviewers drops from 2,207 to 1,422 words: seventeen candidate cuts were benched, sixteen ship, and the plan-impact rule and every ladder rule stay.",
+          "note": "2026-12-21-shared-reviewer-core-cut-from-2-207-to-1-422-words.md"
+        },
+        {
+          "change_type": "fixed",
+          "title": "Targeted check matches base failures that differ only in random values",
+          "description": "The targeted check and the full check treat unittest failures that differ only in UUIDs or object addresses as the same failure.",
+          "note": "2026-12-21-targeted-check-matches-base-failures-that-differ.md"
+        },
+        {
+          "change_type": "changed",
+          "title": "Targeted check puts back changes the base also makes",
+          "description": "The targeted check puts back tracked files a suite deletes or changes the same way on the base commit.",
+          "note": "2026-12-21-targeted-check-puts-back-changes-the-base-also-makes.md"
+        },
+        {
+          "change_type": "changed",
+          "title": "Targeted check reuses a finished command run",
+          "description": "The targeted check reuses a gate command that already passed on the same tree and environment.",
+          "note": "2026-12-21-targeted-check-reuses-a-finished-command-run.md"
+        },
+        {
+          "change_type": "fixed",
+          "title": "Test checks read cd commands and pytest called by its path",
+          "description": "The targeted check drops deleted files after a cd, and pytest called by its path counts as a test run.",
+          "note": "2026-12-21-test-checks-read-cd-commands-and-pytest-called-by.md"
+        },
+        {
+          "change_type": "changed",
+          "title": "The review loop waits on the targeted check across calls",
+          "description": "The review loop and /code resume run the targeted check through code_wait.py check, and treat exit 3 and exit 4 as no verdict.",
+          "note": "2026-12-21-the-review-loop-waits-on-the-targeted-check-across.md"
+        }
+      ]
     }
   ],
   "lines": [
@@ -1387,7 +1533,24 @@
     {
       "line": "v1.12",
       "tags": [
-        "v1.12.0"
+        "v1.12.0",
+        "v1.12.1"
+      ],
+      "tickets": null,
+      "withheld": false,
+      "usd": null,
+      "usd_status": "no_data",
+      "prompts": null,
+      "minutes": null,
+      "caught_before_merge": null,
+      "reached_pr_or_prod": null,
+      "escape_status": "no_data",
+      "deltas": null
+    },
+    {
+      "line": "v1.13",
+      "tags": [
+        "v1.13.0"
       ],
       "tickets": null,
       "withheld": false,

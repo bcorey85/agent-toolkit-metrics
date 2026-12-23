@@ -1335,6 +1335,254 @@
           "note": "2026-12-21-the-review-loop-waits-on-the-targeted-check-across.md"
         }
       ]
+    },
+    {
+      "tag": "v1.14.0",
+      "date": "2026-12-22",
+      "week": "2026-12-21",
+      "notes": [
+        {
+          "change_type": "changed",
+          "title": "merge_gate reads check-rule-texts as JSON",
+          "description": "lib/rule_text_check.py reads check-rule-texts --json output instead of parsing printed text with regexes, and direct_check_pass moves into land_lane.py with remote_base_ref moved to lib/git_calls.py.",
+          "note": "2026-12-21-merge-gate-reads-check-rule-texts-as-json.md"
+        },
+        {
+          "change_type": "added",
+          "title": "Record how each reflect violation ended",
+          "description": "A /reflect violation handed to /review findings= or commented on through /cc ends as fixed, declined or open on its own row.",
+          "note": "2026-12-21-record-how-each-reflect-violation-ended.md"
+        },
+        {
+          "change_type": "added",
+          "title": "Reflect logs its violations and counts them by category",
+          "description": "/reflect logs a run row and one row per violation, and reflect_rows.py lists, closes and counts them by category.",
+          "note": "2026-12-21-reflect-logs-its-violations-and-counts-them-by.md"
+        },
+        {
+          "change_type": "added",
+          "title": "Telemetry writer takes reflect run and finding rows without touching the audited repo",
+          "description": "The review row writer takes gate=reflect, stores reflect-run and reflect-finding rows, and saves no snapshot for them.",
+          "note": "2026-12-21-telemetry-writer-takes-reflect-run-and-finding.md"
+        },
+        {
+          "change_type": "changed",
+          "title": "Phases run lint and only the test files they changed",
+          "description": "The hand-back gate and the phase check run lint on the changed files and only the test files the phase changed or added; plan test commands wait for the close.",
+          "note": "2026-12-22-phases-run-lint-and-only-the-test-files-they.md"
+        },
+        {
+          "change_type": "added",
+          "title": "The close runs each plan test command once and keeps its result",
+          "description": "The close runs each plan test command once on the final tree, compares a failure with the base, keeps finished results across a kill, and refuses credit and done until each has a result.",
+          "note": "2026-12-22-the-close-runs-each-plan-test-command-once-and.md"
+        }
+      ]
+    },
+    {
+      "tag": "v1.15.0",
+      "date": "2026-12-23",
+      "week": "2026-12-21",
+      "notes": [
+        {
+          "change_type": "fixed",
+          "title": "A CI job that got no GitHub machine is not a failed test",
+          "description": "A CI job that got no GitHub machine no longer pauses merges or reverts a merge.",
+          "note": "2026-12-22-a-ci-job-that-got-no-github-machine-is-not-a.md"
+        },
+        {
+          "change_type": "fixed",
+          "title": "A /code Close pass can rewrite the ticket's Comments section",
+          "description": "The fork write gate passes a rewrite of only the Comments section of an existing 00-ticket.md.",
+          "note": "2026-12-22-a-code-close-pass-can-rewrite-the-ticket-s.md"
+        },
+        {
+          "change_type": "changed",
+          "title": "A code fork writes its stop text once",
+          "description": "A /code, /review or /review findings= fork writes its stop to the stop file and replies with the file's path; the caller reads the file.",
+          "note": "2026-12-22-a-code-fork-writes-its-stop-text-once.md"
+        },
+        {
+          "change_type": "fixed",
+          "title": "A commit is recorded when the same call removes its worktree",
+          "description": "branch_facts.py reads a removed worktree's commits through the shared Git directory, where it used to lose both the commit and the failure record.",
+          "note": "2026-12-22-a-commit-is-recorded-when-the-same-call-removes.md"
+        },
+        {
+          "change_type": "added",
+          "title": "A declined reflect violation is sent to the single-sightings ledger",
+          "description": "A newly declined violation sends its one-line pattern and component to gh_queue.py sighting.",
+          "note": "2026-12-22-a-declined-reflect-violation-is-sent-to-the-single.md"
+        },
+        {
+          "change_type": "added",
+          "title": "A lane can read the merge gate's checks early, and a sleep on a self-reporting run is refused",
+          "description": "A new lane check prints the merge gate's static checks before a lane reports done, and the main session can no longer sleep and then read a running landing or test run.",
+          "note": "2026-12-22-a-lane-can-read-the-merge-gate-s-checks-early-and.md"
+        },
+        {
+          "change_type": "fixed",
+          "title": "A phase check runs locally with suites on GitHub, and starts no whole suite",
+          "description": "The targeted phase check no longer leaves its commands to CI, and a package.json script that runs a whole suite is left out of it.",
+          "note": "2026-12-22-a-phase-check-runs-locally-with-suites-on-github.md"
+        },
+        {
+          "change_type": "fixed",
+          "title": "A resume keeps the close recap that still describes the tree",
+          "description": "phase_start.py no longer renames close-recap.md; plan_edit.py tick refuses a recap older than a review loop's state.",
+          "note": "2026-12-22-a-resume-keeps-the-close-recap-that-still.md"
+        },
+        {
+          "change_type": "fixed",
+          "title": "A resume with new feedback is no longer refused as a repeat stop",
+          "description": "phase_start.py --resume counts its own note in the repeat-stop check and records it in resume.json.",
+          "note": "2026-12-22-a-resume-with-new-feedback-is-no-longer-refused-as.md"
+        },
+        {
+          "change_type": "fixed",
+          "title": "A review with no findings passes the label check",
+          "description": "check-labels with no --finding prints no findings and exits 0.",
+          "note": "2026-12-22-a-review-with-no-findings-passes-the-label-check.md"
+        },
+        {
+          "change_type": "fixed",
+          "title": "A test run under timeout gets the memory cap added",
+          "description": "The memory cap hook adds the cap in front of `timeout <duration> <test command>`, alone or in a chain, where it used to block the call.",
+          "note": "2026-12-22-a-test-run-under-timeout-gets-the-memory-cap-added.md"
+        },
+        {
+          "change_type": "added",
+          "title": "A violation the user caught is logged apart from the reflect rate",
+          "description": "reflect_rows.py catch logs a violation the user caught, with source=user and no run row, and counts shows those apart.",
+          "note": "2026-12-22-a-violation-the-user-caught-is-logged-apart-from.md"
+        },
+        {
+          "change_type": "changed",
+          "title": "Close-branch runs the merge gate checks before a lane reports done",
+          "description": "/close-branch Step 1 runs lane_check.py on a branch that merge_gate.py lands, so a refusal is fixed inside the lane.",
+          "note": "2026-12-22-close-branch-runs-the-merge-gate-checks-before-a.md"
+        },
+        {
+          "change_type": "added",
+          "title": "/glossary unify settles one meaning per word for an area",
+          "description": "A new /glossary unify mode finds words with several meanings and names that hide what the code does, agrees one meaning per word with the user, then renames in one batch.",
+          "note": "2026-12-22-glossary-unify-settles-one-meaning-per-word-for-an.md"
+        },
+        {
+          "change_type": "changed",
+          "title": "Move the command scan out of check_scope.py",
+          "description": "A split with no behavior change moves the scan of a whole command line from check_scope.py into lib/check_scan.py.",
+          "note": "2026-12-22-move-the-command-scan-out-of-check-scope-py.md"
+        },
+        {
+          "change_type": "changed",
+          "title": "Move the whole-suite reader into lib/whole_suite_steps.py",
+          "description": "A split with no behavior change moves the reader that says whether a verification command runs a whole test suite into lib/whole_suite_steps.py.",
+          "note": "2026-12-22-move-the-whole-suite-reader-into-lib-whole-suite.md"
+        },
+        {
+          "change_type": "fixed",
+          "title": "One matcher ties a loop-end finding to a file and line",
+          "description": "A line with one fixed and one skipped finding no longer logs the escape as fixed or replies Fixed to its Aikido comment.",
+          "note": "2026-12-22-one-matcher-ties-a-loop-end-finding-to-a-file-and.md"
+        },
+        {
+          "change_type": "fixed",
+          "title": "Plan-verifier gets the close-check log path only when the log exists",
+          "description": "The review loop's Step 8 prompt names close-check.log only when that file exists.",
+          "note": "2026-12-22-plan-verifier-gets-the-close-check-log-path-only.md"
+        },
+        {
+          "change_type": "changed",
+          "title": "Reflect ends its report on a command line, not an offer",
+          "description": "The /reflect report ends on a To fix these line with the ids, and a finding with nothing left to change stays open without a question.",
+          "note": "2026-12-22-reflect-ends-its-report-on-a-command-line-not-an.md"
+        },
+        {
+          "change_type": "fixed",
+          "title": "repo-name prints a submodule's own name",
+          "description": "repo-name prints a submodule's own name, not `modules`.",
+          "note": "2026-12-22-repo-name-prints-a-submodule-s-own-name.md"
+        },
+        {
+          "change_type": "changed",
+          "title": "Review names its arguments once and callers start review-findings directly",
+          "description": "The /review skill text holds its arguments once, not six times, and /cc and /pr-comments call review-findings without loading /review first.",
+          "note": "2026-12-22-review-names-its-arguments-once-and-callers-start.md"
+        },
+        {
+          "change_type": "changed",
+          "title": "Round-two reviewers get one diff when the fix diff is the base diff",
+          "description": "When nothing differed from the base before the fix, the round-two prompt says so in one line and carries no second copy of the diff.",
+          "note": "2026-12-22-round-two-reviewers-get-one-diff-when-the-fix-diff.md"
+        },
+        {
+          "change_type": "added",
+          "title": "Skills record a violation the user caught",
+          "description": "/reflect, /cc and /escape say when a session records an engineering violation the user caught.",
+          "note": "2026-12-22-skills-record-a-violation-the-user-caught.md"
+        },
+        {
+          "change_type": "changed",
+          "title": "Split coder_gate.py by subject and judge a shell write by the work tree that holds it",
+          "description": "coder_gate.py goes from 887 to 401 lines in four modules by subject, and a coder's shell write into another work tree than the hook's cwd is now denied.",
+          "note": "2026-12-22-split-coder-gate-py-by-subject-and-judge-a-shell.md"
+        },
+        {
+          "change_type": "changed",
+          "title": "Split the Automated Verification items out of plan_sections",
+          "description": "The Automated Verification items moved out of plan_sections.py into plan_automated_items.py, with no behavior change.",
+          "note": "2026-12-22-split-the-automated-verification-items-out-of-plan.md"
+        },
+        {
+          "change_type": "changed",
+          "title": "Stage notes say what a file is for, why to read it and what to check",
+          "description": "READ and ESCALATE notes from /stage say what the file is for, why it needs a human read and what to check, and the phase-end Read first list carries them.",
+          "note": "2026-12-22-stage-notes-say-what-a-file-is-for-why-to-read-it.md"
+        },
+        {
+          "change_type": "fixed",
+          "title": "The cancel text no longer says fork_children.py stops a review loop",
+          "description": "The /code description, the run-notes line and three files that said coder packet now match what runs: fork_children.py lists a code-fork's live agents and its PreToolUse hook still blocks a TaskStop once while one runs, and the coder prompt is built from prose.",
+          "note": "2026-12-22-the-cancel-text-no-longer-says-fork-children-py.md"
+        },
+        {
+          "change_type": "changed",
+          "title": "The close checks criteria before the full tests",
+          "description": "The close checks the ticket's criteria before the full tests, and a fix agent no longer runs the close's own tests.",
+          "note": "2026-12-22-the-close-checks-criteria-before-the-full-tests.md"
+        },
+        {
+          "change_type": "changed",
+          "title": "The close runs each Django test once and compares only failed tests first",
+          "description": "manage.py test commands with one setup share one run at the close, each counted only when its own tests show in that run's output; a failure reruns the failed tests on both sides before the whole command runs on the base; a file deleted before a command and written by it no longer stops the close.",
+          "note": "2026-12-22-the-close-runs-each-django-test-once-and-compares.md"
+        },
+        {
+          "change_type": "changed",
+          "title": "The hand-back gate checks format, its run is reused, and the coder runs only its own tests",
+          "description": "A phase coder's hand-back runs the phase check's format step, the phase check reuses the hand-back run on the same tree, and the coder runs only the tests it changed and those of the code it changed.",
+          "note": "2026-12-22-the-hand-back-gate-checks-format-its-run-is-reused.md"
+        },
+        {
+          "change_type": "removed",
+          "title": "The helpers the scripted review path left behind are deleted",
+          "description": "Helpers whose last caller was the deleted scripted review path are gone, with the landing check that looked for a review only that path started.",
+          "note": "2026-12-22-the-helpers-the-scripted-review-path-left-behind.md"
+        },
+        {
+          "change_type": "changed",
+          "title": "The plan check refuses a Django test command that finds no tests",
+          "description": "plan_check.py check fails a manage.py test item with no app named that runs outside the manage.py folder, where Django finds 0 tests and exits 0.",
+          "note": "2026-12-22-the-plan-check-refuses-a-django-test-command-that.md"
+        },
+        {
+          "change_type": "removed",
+          "title": "The retired scripted review path is deleted",
+          "description": "code_phase.py, review_driver.py, review_core.py, stray_guard.py, coder_packet.py and the eight modules only the scripts used are gone; /code, /review and /close-branch already ran the review loop from skill prose.",
+          "note": "2026-12-22-the-retired-scripted-review-path-is-deleted.md"
+        }
+      ]
     }
   ],
   "lines": [
@@ -1551,6 +1799,38 @@
       "line": "v1.13",
       "tags": [
         "v1.13.0"
+      ],
+      "tickets": null,
+      "withheld": false,
+      "usd": null,
+      "usd_status": "no_data",
+      "prompts": null,
+      "minutes": null,
+      "caught_before_merge": null,
+      "reached_pr_or_prod": null,
+      "escape_status": "no_data",
+      "deltas": null
+    },
+    {
+      "line": "v1.14",
+      "tags": [
+        "v1.14.0"
+      ],
+      "tickets": null,
+      "withheld": false,
+      "usd": null,
+      "usd_status": "no_data",
+      "prompts": null,
+      "minutes": null,
+      "caught_before_merge": null,
+      "reached_pr_or_prod": null,
+      "escape_status": "no_data",
+      "deltas": null
+    },
+    {
+      "line": "v1.15",
+      "tags": [
+        "v1.15.0"
       ],
       "tickets": null,
       "withheld": false,

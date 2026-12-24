@@ -1583,6 +1583,255 @@
           "note": "2026-12-22-the-retired-scripted-review-path-is-deleted.md"
         }
       ]
+    },
+    {
+      "tag": "v1.16.0",
+      "date": "2026-12-23",
+      "week": "2026-12-21",
+      "notes": [
+        {
+          "change_type": "fixed",
+          "title": "A base failure excuses nothing when the base run would use the branch's code or packages",
+          "description": "The phase check and the close run refuse to excuse a failure when the base run would import the checkout, when the branch changed the dependencies, or when the command names the checkout. The base run now works in a temp folder under a lock and prints a start line.",
+          "note": "2026-12-22-a-base-failure-excuses-nothing-when-the-base-run.md"
+        },
+        {
+          "change_type": "changed",
+          "title": "A failure already on the base no longer withholds review credit",
+          "description": "The whole check and review credit compare each failed test with the base, in every kind of repo.",
+          "note": "2026-12-22-a-failure-already-on-the-base-no-longer-withholds.md"
+        },
+        {
+          "change_type": "fixed",
+          "title": "A new phase starts with no review-loop state from the last one",
+          "description": "phase_start.py moves the review-loop state files aside unless a resume continues the same phase.",
+          "note": "2026-12-22-a-new-phase-starts-with-no-review-loop-state-from.md"
+        },
+        {
+          "change_type": "fixed",
+          "title": "A report may end on a question that it says is the user's to decide",
+          "description": "The permission-question gate passes a closing question when the report says that a decision is the user's, and reads a process named by its script.",
+          "note": "2026-12-22-a-report-may-end-on-a-question-that-it-says-is-the.md"
+        },
+        {
+          "change_type": "fixed",
+          "title": "A resumed phase's passing check counts as its review at the stop",
+          "description": "A /code resume whose ordinary phase has a passing targeted check of the tree can write its stop, and a tick in a git-ignored plan counts as progress.",
+          "note": "2026-12-22-a-resumed-phase-s-passing-check-counts-as-its.md"
+        },
+        {
+          "change_type": "fixed",
+          "title": "A sweep failure from a removed checkout names that checkout",
+          "description": "A branch row no longer reports a hook failure that came from another, deleted checkout.",
+          "note": "2026-12-22-a-sweep-failure-from-a-removed-checkout-names-that.md"
+        },
+        {
+          "change_type": "changed",
+          "title": "A pytest failure that is already on the base no longer stops the close",
+          "description": "The close run and the phase check compare pytest failures test by test with the base, from a report the command writes on a copy of the branch.",
+          "note": "2026-12-22-pytest-failures-are-compared-with-the-base.md"
+        },
+        {
+          "change_type": "fixed",
+          "title": "The checked tree no longer changes by itself after a quick edit",
+          "description": "The work tree fingerprint no longer misses a same-size edit made in the same second as a commit.",
+          "note": "2026-12-22-the-checked-tree-no-longer-changes-by-itself-after.md"
+        },
+        {
+          "change_type": "changed",
+          "title": "The close names every excused failure by test name",
+          "description": "A command covered by another command's run now names the tests that run excused, and the whole check prints the names under its pre-existing failure line.",
+          "note": "2026-12-22-the-close-names-every-excused-failure-by-test-name.md"
+        },
+        {
+          "change_type": "fixed",
+          "title": "The goal-blind research runs no longer take over the herdr pane",
+          "description": "A herdr pane keeps pointing at its own session after an eng-spec research run.",
+          "note": "2026-12-22-the-goal-blind-research-runs-no-longer-take-over.md"
+        },
+        {
+          "change_type": "fixed",
+          "title": "The hillclimb projection counts a fixed cost per reader and current page rates",
+          "description": "Hillclimb prints a range of projected tokens that holds what its Sonnet 5.6 runs used.",
+          "note": "2026-12-22-the-hillclimb-projection-counts-a-fixed-cost-per.md"
+        },
+        {
+          "change_type": "fixed",
+          "title": "The landing gate lets a help call of merge_gate and land_lane through",
+          "description": "A help call of merge_gate.py or land_lane.py passes the git discipline gate, piped or chained with other steps.",
+          "note": "2026-12-22-the-landing-gate-lets-a-help-call-of-merge-gate.md"
+        },
+        {
+          "change_type": "changed",
+          "title": "A vitest or jest failure that is already on the base no longer stops the close",
+          "description": "The close run and the phase check follow a package script to vitest or jest and compare its failures test by test with the base.",
+          "note": "2026-12-22-vitest-and-jest-failures-are-compared-with-the-base.md"
+        },
+        {
+          "change_type": "fixed",
+          "title": "A hillclimb quote waits for the reader transcript to hold the page",
+          "description": "hillclimb_reads.py next --quote and quote wait up to 5 seconds for the reader's transcript to hold the page just printed, then answer with a retry that needs no reprint.",
+          "note": "2026-12-23-a-hillclimb-quote-waits-for-the-reader-transcript.md"
+        },
+        {
+          "change_type": "fixed",
+          "title": "A review run moves its old files aside before it writes",
+          "description": "/review, /review findings= and the inline close loop move an earlier run's state and stop files aside with write_stop.py --start, and /review keeps its state in its own file.",
+          "note": "2026-12-23-a-review-run-moves-its-old-files-aside-before-it.md"
+        },
+        {
+          "change_type": "changed",
+          "title": "An agent wait lasts 150 seconds instead of 90",
+          "description": "code_wait.py waits up to 150 s per call, so a code-fork repeats the call less often while an agent or a targeted check runs.",
+          "note": "2026-12-23-an-agent-wait-lasts-150-seconds-instead-of-90.md"
+        },
+        {
+          "change_type": "removed",
+          "title": "Last unused frontmatter and ticket-criteria helpers are deleted",
+          "description": "The helpers that only tests still called are gone from the frontmatter reader and the ticket-criteria parser.",
+          "note": "2026-12-23-last-unused-frontmatter-and-ticket-criteria.md"
+        },
+        {
+          "change_type": "fixed",
+          "title": "Numbered Chrome profile stores are refused by the credential read hook",
+          "description": "The credential read hook refuses Login Data, Cookies and Web Data in a numbered Chrome profile, and no longer prints a grep warning on each Read.",
+          "note": "2026-12-23-numbered-chrome-profile-stores-are-refused-by-the.md"
+        },
+        {
+          "change_type": "added",
+          "title": "Reflect violations are counted by failure class with a reason",
+          "description": "Each /reflect violation carries an approved failure class and a one-line reason, and reflect_rows.py counts groups by class and shows proposed class names.",
+          "note": "2026-12-23-reflect-violations-are-counted-by-failure-class.md"
+        },
+        {
+          "change_type": "fixed",
+          "title": "The close accepts valid closes it refused",
+          "description": "/close-branch accepts five kinds of valid close it refused, and its recap names what nobody checked and every extra file it deletes.",
+          "note": "2026-12-23-the-close-accepts-valid-closes-it-refused.md"
+        },
+        {
+          "change_type": "removed",
+          "title": "Unused full-check receipt helpers are deleted",
+          "description": "Helpers that only tests still called are gone from the full-check receipt and the targeted check.",
+          "note": "2026-12-23-unused-full-check-receipt-helpers.md"
+        }
+      ]
+    },
+    {
+      "tag": "v1.17.0",
+      "date": "2026-12-23",
+      "week": "2026-12-21",
+      "notes": [
+        {
+          "change_type": "changed",
+          "title": "Toolkit script names say what the code does and use the glossary's words",
+          "description": "About 105 function, constant and class names in the toolkit scripts now say what the code does and use the glossary's words; no behavior, key, flag or exit code changes.",
+          "note": "2026-12-22-toolkit-script-names-say-what-the-code-does-and.md"
+        },
+        {
+          "change_type": "changed",
+          "title": "Copies and rewritten helpers are a must-fix from the smell-reviewer",
+          "description": "smell:M1 replaces smell:S1 (copies that must stay in sync) and smell:M2 replaces smell:S2 (a rewritten helper): both are must-fix.",
+          "note": "2026-12-23-copies-and-rewritten-helpers-are-a-must-fix-from.md"
+        },
+        {
+          "change_type": "changed",
+          "title": "Ten rules found twice by /reflect have one home each",
+          "description": "Ten rules that lanes merged since v1.15.0 stated or coded more than once now have one home; one behavior changes, the stop file that a review-run resume reads.",
+          "note": "2026-12-23-ten-rules-found-twice-by-reflect-have-one-home.md"
+        },
+        {
+          "change_type": "fixed",
+          "title": "The review check counts stops in bare-layout run folders and write_stop.py stops",
+          "description": "The hand-back review check accepts an incomplete stop in a bare-layout run folder and one written through write_stop.py.",
+          "note": "2026-12-23-the-review-check-counts-stops-in-bare-layout-run.md"
+        },
+        {
+          "change_type": "fixed",
+          "title": "The review check reads past queued messages",
+          "description": "The hand-back review check judges /code runs again when queued messages come ahead of the skill text.",
+          "note": "2026-12-23-the-review-check-reads-past-queued-messages.md"
+        }
+      ]
+    },
+    {
+      "tag": "v1.18.0",
+      "date": "2026-12-24",
+      "week": "2026-12-21",
+      "notes": [
+        {
+          "change_type": "fixed",
+          "title": "A capped check command reaches the shell unchanged",
+          "description": "A capped check command reaches the shell with its ${name} and $$ as written.",
+          "note": "2026-12-23-a-capped-check-command-reaches-the-shell-unchanged.md"
+        },
+        {
+          "change_type": "fixed",
+          "title": "A review run keeps its files in the reviewed repo's run folder",
+          "description": "A review run keeps its files in the reviewed repo's run folder.",
+          "note": "2026-12-23-a-review-run-keeps-its-files-in-the-reviewed-repo.md"
+        },
+        {
+          "change_type": "changed",
+          "title": "A should-fix is fixed before the merge, not deferred",
+          "description": "A should-fix is fixed before the merge and left in only by a ruling; close-branch sends it to the coder, and a coder skips a finding only when it is wrong.",
+          "note": "2026-12-23-a-should-fix-is-fixed-before-the-merge-not.md"
+        },
+        {
+          "change_type": "changed",
+          "title": "Branch row lists every failed source and six small telemetry and adr trims",
+          "description": "The branch row's failed list holds every failed source in recorded order, and the adr resolver reports its real error.",
+          "note": "2026-12-23-branch-row-lists-every-failed-source-and-six-small.md"
+        },
+        {
+          "change_type": "fixed",
+          "title": "Phase scope check accepts extensionless and base-relative file names",
+          "description": "The phase-end scope check no longer lists a file as unnamed when the phase names it with no extension or relative to a base folder.",
+          "note": "2026-12-23-phase-scope-check-accepts-extensionless-and-base.md"
+        },
+        {
+          "change_type": "changed",
+          "title": "Smell findings are should-fix and cover copies, names and roundabout code",
+          "description": "Smell findings are should-fix: two agreeing copies count, a second word for a named concept and roundabout code are findings, and unused code has one rule.",
+          "note": "2026-12-23-smell-findings-are-should-fix-and-cover-copies.md"
+        },
+        {
+          "change_type": "changed",
+          "title": "The coder leaves one version of what it adds",
+          "description": "Before hand-back the coder checks its diff for second versions of each value, message, helper or block it added, and keeps one; the review loop's fix brief counts that as part of the fix.",
+          "note": "2026-12-23-the-coder-leaves-one-version-of-what-it-adds.md"
+        },
+        {
+          "change_type": "removed",
+          "title": "The hand-back hook no longer checks a code-fork",
+          "description": "Only the SubagentStop hook checks a code-fork's end; the SubagentHandback copy of the two checks is gone.",
+          "note": "2026-12-23-the-hand-back-hook-no-longer-checks-a-code-fork.md"
+        },
+        {
+          "change_type": "removed",
+          "title": "The open-child gate drops its goal-blind-researcher half",
+          "description": "Removes the goal-blind-researcher half of the open-child hand-back gate and its spec-budget entry; no agent of that name exists.",
+          "note": "2026-12-23-the-open-child-gate-drops-its-goal-blind.md"
+        },
+        {
+          "change_type": "changed",
+          "title": "The review loop sends back a report that read part of the diff",
+          "description": "A reviewer report that lists a file of the round as read in part, a PASS included, goes back to that reviewer once, then stops the loop.",
+          "note": "2026-12-23-the-review-loop-sends-back-a-report-that-read-part.md"
+        },
+        {
+          "change_type": "changed",
+          "title": "The smell pack states the proof of dead weight and the copy bar once",
+          "description": "The smell pack states what proves dead weight only in smell:S3, and logic repeated in a diff counts only when smell:S1 or smell:S2 fits.",
+          "note": "2026-12-23-the-smell-pack-states-the-proof-of-dead-weight-and.md"
+        },
+        {
+          "change_type": "changed",
+          "title": "Unused code the diff adds or strands is a must-fix from the smell-reviewer",
+          "description": "smell:M3 makes code proven unused a must-fix when the diff adds it or removes its last use; other dead weight stays smell:S3.",
+          "note": "2026-12-23-unused-code-the-diff-adds-or-strands-is-a-must-fix.md"
+        }
+      ]
     }
   ],
   "lines": [
@@ -1831,6 +2080,54 @@
       "line": "v1.15",
       "tags": [
         "v1.15.0"
+      ],
+      "tickets": null,
+      "withheld": false,
+      "usd": null,
+      "usd_status": "no_data",
+      "prompts": null,
+      "minutes": null,
+      "caught_before_merge": null,
+      "reached_pr_or_prod": null,
+      "escape_status": "no_data",
+      "deltas": null
+    },
+    {
+      "line": "v1.16",
+      "tags": [
+        "v1.16.0"
+      ],
+      "tickets": null,
+      "withheld": false,
+      "usd": null,
+      "usd_status": "no_data",
+      "prompts": null,
+      "minutes": null,
+      "caught_before_merge": null,
+      "reached_pr_or_prod": null,
+      "escape_status": "no_data",
+      "deltas": null
+    },
+    {
+      "line": "v1.17",
+      "tags": [
+        "v1.17.0"
+      ],
+      "tickets": null,
+      "withheld": false,
+      "usd": null,
+      "usd_status": "no_data",
+      "prompts": null,
+      "minutes": null,
+      "caught_before_merge": null,
+      "reached_pr_or_prod": null,
+      "escape_status": "no_data",
+      "deltas": null
+    },
+    {
+      "line": "v1.18",
+      "tags": [
+        "v1.18.0"
       ],
       "tickets": null,
       "withheld": false,

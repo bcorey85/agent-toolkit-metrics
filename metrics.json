@@ -129,8 +129,8 @@
       "thin": false,
       "tickets": 12,
       "withheld": false,
-      "usd": null,
-      "usd_status": "unknown_model",
+      "usd": 79.55,
+      "usd_status": "ok",
       "prompts": 35.0,
       "minutes": 134.7,
       "caught_before_merge": 1.167,
@@ -1832,6 +1832,525 @@
           "note": "2026-12-23-unused-code-the-diff-adds-or-strands-is-a-must-fix.md"
         }
       ]
+    },
+    {
+      "tag": "v2.0.0",
+      "date": "2026-12-25",
+      "week": "2026-12-21",
+      "notes": [
+        {
+          "change_type": "changed",
+          "title": "A failed temp cleanup lists what it left in the folder",
+          "description": "A test file that fails on a temp folder that is not empty lists what is still in the folder.",
+          "note": "2026-12-23-a-failed-temp-cleanup-lists-what-it-left-in-the.md"
+        },
+        {
+          "change_type": "fixed",
+          "title": "A findings review takes its default base from the reviewed repo",
+          "description": "A findings run takes its default base from the repo it reviews, not from its starting directory.",
+          "note": "2026-12-23-a-findings-review-takes-its-default-base-from-the.md"
+        },
+        {
+          "change_type": "fixed",
+          "title": "An AC that no test can check and a lint-only check can close",
+          "description": "An AC that no test can apply to is settled from the code with a one-line reason, and a lint-only check in a repo with no CI passes as itself, at the round cap too.",
+          "note": "2026-12-23-an-ac-that-no-test-can-check-and-a-lint-only-check.md"
+        },
+        {
+          "change_type": "removed",
+          "title": "CI no longer runs a macOS job",
+          "description": "The script-tests workflow drops its macOS job, so a missing GitHub macOS machine no longer blocks a landing.",
+          "note": "2026-12-23-ci-no-longer-runs-a-macos-job.md"
+        },
+        {
+          "change_type": "changed",
+          "title": "Eng-spec commits the finished plan before the handoff prompt",
+          "description": "/eng-spec commits the finished plan's folder before it prints the handoff prompt.",
+          "note": "2026-12-23-eng-spec-commits-the-finished-plan-before-the.md"
+        },
+        {
+          "change_type": "changed",
+          "title": "/glossary setup writes one bullet per term",
+          "description": "The /glossary setup template now puts each term on one line, in place of a heading and up to three paragraphs.",
+          "note": "2026-12-23-glossary-setup-writes-one-bullet-per-term.md"
+        },
+        {
+          "change_type": "changed",
+          "title": "The close records each plan command once and the AC checker judges its log",
+          "description": "A script runs each plan command once per code state and stores facts; the AC checker gives every plan item a verdict with the log line that shows it.",
+          "note": "2026-12-23-one-closing-runner-runs-every-plan-check-once.md"
+        },
+        {
+          "change_type": "fixed",
+          "title": "One shared file decides what proof an AC needs, and a forbidden test no longer counts by reading",
+          "description": "The proof an AC needs is written once, a covering test that may not run no longer proves its AC by being read, and two script helpers have one copy.",
+          "note": "2026-12-23-one-shared-file-decides-what-proof-an-ac-needs-and.md"
+        },
+        {
+          "change_type": "fixed",
+          "title": "Review runs confirm their own rulings",
+          "description": "A /review or /close-branch run with no /code run confirms its own user rulings.",
+          "note": "2026-12-23-review-runs-confirm-their-own-rulings-and-take-the.md"
+        },
+        {
+          "change_type": "removed",
+          "title": "stale_prose.py is deleted",
+          "description": "stale_prose.py, its tests and the two source_text helpers only it used are gone.",
+          "note": "2026-12-23-stale-prose-py-is-deleted.md"
+        },
+        {
+          "change_type": "removed",
+          "title": "The /audit skill is deleted",
+          "description": "The /audit skill and its three lanes are gone; the scripts that write the logs it read stay.",
+          "note": "2026-12-23-the-audit-skill-is-deleted.md"
+        },
+        {
+          "change_type": "changed",
+          "title": "The coder and the smell reviewer share one definition of a copy",
+          "description": "What counts as a copy is one marked passage in the smell pack, and build_reviewers.py writes it into the coder too; --check fails when either differs.",
+          "note": "2026-12-23-the-coder-and-the-smell-reviewer-share-one.md"
+        },
+        {
+          "change_type": "removed",
+          "title": "The deferred-push hook is deleted",
+          "description": "The PreToolUse hook that listed a branch's deferred findings before a push is gone.",
+          "note": "2026-12-23-the-deferred-push-hook-is-deleted.md"
+        },
+        {
+          "change_type": "changed",
+          "title": "The planning word budget no longer counts the eng-spec scripts folder",
+          "description": "The planning word budget stops counting skills/eng-spec/scripts/ and keeps its ceiling of 8,700.",
+          "note": "2026-12-23-the-planning-word-budget-no-longer-counts-the-eng.md"
+        },
+        {
+          "change_type": "changed",
+          "title": "The smell reviewer covers function names, drilled props, copied state and forwarding wrappers",
+          "description": "The smell reviewer files verb and question names, props drilled through UI components, copied server state and forwarding wrappers as should-fix.",
+          "note": "2026-12-23-the-smell-reviewer-covers-function-names-drilled.md"
+        },
+        {
+          "change_type": "fixed",
+          "title": "The targeted check reuses gate runs in an interactive session",
+          "description": "The targeted check of a phase reuses the hand-back gate's test, lint and type runs although an interactive session gives the two different terminal size variables and PATH.",
+          "note": "2026-12-23-the-targeted-check-reuses-gate-runs-in-an-interactive-session.md"
+        },
+        {
+          "change_type": "changed",
+          "title": "A close runs at most two review rounds and offers no third",
+          "description": "A close and a review loop run at most two review rounds and list what is still open.",
+          "note": "2026-12-24-a-close-runs-at-most-two-review-rounds-and-offers.md"
+        },
+        {
+          "change_type": "fixed",
+          "title": "A close takes every open point of an older stop, and starts fresh from an older saved state",
+          "description": "A stop file written before 2.0 has other headings; the close now carries over its open points too. A close that an older version left half done starts again.",
+          "note": "2026-12-24-a-close-takes-every-open-point-of-an-older-stop.md"
+        },
+        {
+          "change_type": "fixed",
+          "title": "A deleted rule file needs no rule-meter evidence",
+          "description": "The merge gate's rule-meter check no longer asks for evidence for a rule file the branch deletes.",
+          "note": "2026-12-24-a-deleted-rule-file-needs-no-rule-meter-evidence.md"
+        },
+        {
+          "change_type": "fixed",
+          "title": "A failed git diff stops the gates, and Pi blocks file output in plan mode",
+          "description": "A failed git diff stops the gates with an error, Pi blocks file output in plan mode, and Pi restores checkpoints.",
+          "note": "2026-12-24-a-failed-git-diff-stops-the-gates-and-pi-blocks.md"
+        },
+        {
+          "change_type": "changed",
+          "title": "A file read only in part no longer stops the review",
+          "description": "A file counts as unread only when a reviewer did not read its diff. A file read in part is named in the last message, but starts no second read and does not block credit.",
+          "note": "2026-12-24-a-file-read-only-in-part-no-longer-stops-the-review.md"
+        },
+        {
+          "change_type": "changed",
+          "title": "A package with no type-check script gets a note, not a guessed tsc",
+          "description": "The coder's hand-back gate no longer runs `tsc --noEmit` because a tsconfig.json exists; it says that no type check ran and what to do.",
+          "note": "2026-12-24-a-package-with-no-type-check-script-gets-a-note.md"
+        },
+        {
+          "change_type": "fixed",
+          "title": "A run whose every test pytest deselected says how to run them",
+          "description": "When pytest deselects every test in a changed file, the targeted check and the hand-back gate say that no test ran and how to run them; it still never passes.",
+          "note": "2026-12-24-a-run-whose-every-test-pytest-deselected-says-how.md"
+        },
+        {
+          "change_type": "changed",
+          "title": "The close reviews a second time only after a wrong-behavior fix",
+          "description": "Round 2 goes out when the fixes include a security, correctness or bug finding, or a file is still unread. It is one code-reviewer over the whole branch, or over only the unread files when only they call for it.",
+          "note": "2026-12-24-a-second-close-review-only-after-a-wrong-behavior-fix.md"
+        },
+        {
+          "change_type": "fixed",
+          "title": "A session reads its running skill again after a compaction, so its rules are not lost",
+          "description": "The SessionStart hook that loads the orchestration rules now also says, after a compaction only, to Read the running skill and the files it names again before the next step.",
+          "note": "2026-12-24-a-session-reads-its-running-skill-again-after-a.md"
+        },
+        {
+          "change_type": "fixed",
+          "title": "A user's approval counts only for the task it was given for",
+          "description": "A recorded ruling is tied to its plan, ticket or named task. The next task in the same checkout no longer sees it, and the close of the same task still does.",
+          "note": "2026-12-24-a-user-s-approval-counts-only-for-the-task-it-was.md"
+        },
+        {
+          "change_type": "changed",
+          "title": "An ask that changes nothing no longer stops the close",
+          "description": "A question whose answer changes no behavior, check or criterion waits for the last message, which also names how each open point of the phase stops ended.",
+          "note": "2026-12-24-an-ask-that-changes-nothing-no-longer-stops-the-close.md"
+        },
+        {
+          "change_type": "changed",
+          "title": "Both walks follow the one tested instruction",
+          "description": "The phase stop and the close walk the change from one shared file, which explains and does not judge.",
+          "note": "2026-12-24-both-walks-follow-the-one-tested-instruction.md"
+        },
+        {
+          "change_type": "changed",
+          "title": "/close-branch reads one frozen tree, fixes in one batch, then checks the final tree once",
+          "description": "The main session drives the close. Code and security review, structure review and the AC check run at the same time; decisions are sorted before any edit; the final tests start only when nothing is open.",
+          "note": "2026-12-24-close-branch-reviews-once-then-proves-the-final-tree-once.md"
+        },
+        {
+          "change_type": "changed",
+          "title": "/code builds in the main session, one phase at a time, and reads its own diff before each stop",
+          "description": "The session that runs /code is the builder for every phase. No code-fork, no coder per phase, no hand-back gate; the repo's own checks, a read of the diff and the human stop remain.",
+          "note": "2026-12-24-code-builds-in-the-main-session-and-stops-after-each.md"
+        },
+        {
+          "change_type": "removed",
+          "title": "/code reads its phase from the plan and starts with no start or scope script",
+          "description": "phase_start.py and phase_scope.py are gone; /code reads the plan's phase, saves the run notes itself and starts.",
+          "note": "2026-12-24-code-reads-its-phase-from-the-plan-and-starts-with.md"
+        },
+        {
+          "change_type": "removed",
+          "title": "/code runs the repo's own checks and no script guesses them",
+          "description": "The build phase runs the tests, lint and type checks the repo documents, not a check script that derives commands.",
+          "note": "2026-12-24-code-runs-the-repo-s-own-checks-and-no-script.md"
+        },
+        {
+          "change_type": "changed",
+          "title": "/commit pulls before it pushes",
+          "description": "/commit pushes through push_branch.py, which pulls before it pushes.",
+          "note": "2026-12-24-commit-pulls-before-it-pushes.md"
+        },
+        {
+          "change_type": "changed",
+          "title": "Each behavior the plan states gets one test",
+          "description": "The builder writes one test for each behavior the plan states, also when the plan lists no test for it. Any other test still needs a failure that is reached in normal use, likely and costly.",
+          "note": "2026-12-24-each-behavior-the-plan-states-gets-one-test.md"
+        },
+        {
+          "change_type": "changed",
+          "title": "Each open point of a phase stop is settled at the close",
+          "description": "A stop carries the points still open, the close's first reviewers check them, and each ends as fixed, shown harmless or a question to the user.",
+          "note": "2026-12-24-each-open-point-of-a-phase-stop-is-settled-at-the.md"
+        },
+        {
+          "change_type": "fixed",
+          "title": "Failed git calls, dotted ticket folders and grouped criteria ids are read right",
+          "description": "Failed git calls, dotted ticket folders and grouped criteria ids no longer read as nothing to report.",
+          "note": "2026-12-24-failed-git-calls-dotted-ticket-folders-and-grouped.md"
+        },
+        {
+          "change_type": "changed",
+          "title": "Four rules that every run ignored without harm are gone",
+          "description": "No ban on piping check output, no demand that the reply is the text of stop.md, no named tool for the review loop's state file, no demand for the edit tools in /code.",
+          "note": "2026-12-24-four-rules-that-every-run-ignored-without-harm-go.md"
+        },
+        {
+          "change_type": "added",
+          "title": "Naming drift found after a credited review is logged as an escape",
+          "description": "/glossary drift logs each clash the branch brought in through log_escape.py, with the new class naming and a mark that a check found it, not the user.",
+          "note": "2026-12-24-naming-drift-after-a-credited-review-is-an-escape.md"
+        },
+        {
+          "change_type": "changed",
+          "title": "A close writes an ADR only when the plan or the repo says yes",
+          "description": "With no ADR line in the plan and no setting for the repo, the answer is no. A close for the user no longer asks.",
+          "note": "2026-12-24-no-adr-unless-the-plan-or-the-repo-says-yes.md"
+        },
+        {
+          "change_type": "fixed",
+          "title": "Safety gates read every spelling of a git, shell and folder option",
+          "description": "Gates share one list each of git options, shells and package folder flags, so no spelling slips past.",
+          "note": "2026-12-24-safety-gates-read-every-spelling-of-a-git-shell.md"
+        },
+        {
+          "change_type": "removed",
+          "title": "Scripts and helpers with no caller are deleted",
+          "description": "Scripts and helpers with no caller are deleted, review-scope and the unreviewed-push check among them.",
+          "note": "2026-12-24-scripts-and-helpers-with-no-caller-are-deleted.md"
+        },
+        {
+          "change_type": "changed",
+          "title": "Shared prompt rules are filled from one home file",
+          "description": "A rule that several prompts share is written in one home file, and build_prompts.py fills it into every prompt that marks it.",
+          "note": "2026-12-24-shared-prompt-rules-are-filled-from-one-home-file.md"
+        },
+        {
+          "change_type": "fixed",
+          "title": "Skill texts and docs say what the code does",
+          "description": "Skill texts, docs and two hook messages say what the code does, and the shared +deep option is gone.",
+          "note": "2026-12-24-skill-texts-and-docs-say-what-the-code-does.md"
+        },
+        {
+          "change_type": "changed",
+          "title": "The builder reads its own diff as the next maintainer, and the quality list is read only at the close",
+          "description": "/code no longer reads quality-read.md for each phase. It extends the code that owns a rule, keeps one version, and reads its diff once as the next maintainer. The close still tests every line of the list.",
+          "note": "2026-12-24-the-builder-reads-its-diff-as-a-maintainer.md"
+        },
+        {
+          "change_type": "changed",
+          "title": "The close fixes four gaps in formatting, whole suites, credit and row writes",
+          "description": "The close formats only what the repo formats, settles whole-suite plan commands, holds credit on an unmet criterion and writes a round's rows in one call.",
+          "note": "2026-12-24-the-close-fixes-four-gaps-in-formatting-whole.md"
+        },
+        {
+          "change_type": "changed",
+          "title": "The close keeps only the findings list as its record",
+          "description": "The close ends with the findings and their outcomes, the criteria, the checks and the files cleanup deletes.",
+          "note": "2026-12-24-the-close-keeps-only-the-findings-list-as-its.md"
+        },
+        {
+          "change_type": "changed",
+          "title": "The close reads only what it needs and keeps one list of what is open",
+          "description": "The close reads five parts of the review loop, runs two scripts less and copies the open points of the last phase stop into its own list. The session rules no longer demand the edit tools.",
+          "note": "2026-12-24-the-close-reads-only-what-it-needs-and-keeps-one-list.md"
+        },
+        {
+          "change_type": "changed",
+          "title": "The close runs no concentration count and asks for no simplify pass",
+          "description": "The close runs no line-count trigger and never asks for a simplify pass; a person starts one.",
+          "note": "2026-12-24-the-close-runs-no-concentration-count-and-asks-for.md"
+        },
+        {
+          "change_type": "changed",
+          "title": "The close runs the changed parts' checks once, last, with the repo's commands",
+          "description": "The close and the review loop run tests, lint and types of the changed parts once after the last fix, with the repo's own commands.",
+          "note": "2026-12-24-the-close-runs-the-changed-parts-checks-once-last.md"
+        },
+        {
+          "change_type": "changed",
+          "title": "The close text says each rule once",
+          "description": "close-branch is shorter: repeats and explanations are gone, and long paragraphs are lists. No rule changes.",
+          "note": "2026-12-24-the-close-text-says-each-rule-once.md"
+        },
+        {
+          "change_type": "changed",
+          "title": "The close walks the change in hunk with stops the session picks",
+          "description": "The close picks 5 to 8 stops itself and walks them in hunk, without sorting files.",
+          "note": "2026-12-24-the-close-walks-the-change-in-hunk-with-stops-the.md"
+        },
+        {
+          "change_type": "changed",
+          "title": "The close writes credit only on passing checks with no open must-fix",
+          "description": "Credit is written only when the changed parts' checks pass and no must-fix finding is open.",
+          "note": "2026-12-24-the-close-writes-credit-only-on-passing-checks.md"
+        },
+        {
+          "change_type": "changed",
+          "title": "The close writes review credit with no check of its own",
+          "description": "loop_credit.py writes the credit row and judges nothing.",
+          "note": "2026-12-24-the-close-writes-review-credit-with-no-check-of.md"
+        },
+        {
+          "change_type": "changed",
+          "title": "The code reviewer asks who must not learn of a record",
+          "description": "One access question makes the reviewer follow every path to a changed record and every field on it, inherited ones too.",
+          "note": "2026-12-24-the-code-reviewer-asks-who-must-not-learn-of-a.md"
+        },
+        {
+          "change_type": "changed",
+          "title": "The criteria check runs beside the first review",
+          "description": "plan-verifier starts with the first review and the same one rechecks only what was open or changed; existing tests can prove that something still works.",
+          "note": "2026-12-24-the-criteria-check-runs-beside-the-first-review.md"
+        },
+        {
+          "change_type": "changed",
+          "title": "The criteria checker answers in plain text and nothing records it",
+          "description": "plan-verifier answers per criterion in plain text, and no script reads or stores the answer.",
+          "note": "2026-12-24-the-criteria-checker-answers-in-plain-text-and.md"
+        },
+        {
+          "change_type": "changed",
+          "title": "The helper placement rule has one home",
+          "description": "The coder and the smell reviewer read one helper placement rule, filled from one home file; the coder now lifts generic steps of three lines or more.",
+          "note": "2026-12-24-the-helper-placement-rule-has-one-home.md"
+        },
+        {
+          "change_type": "removed",
+          "title": "The hook that blocked a repeated check is gone",
+          "description": "quality-check-cap no longer blocks a test, lint or build run that repeats with no edit between; nothing replaces it.",
+          "note": "2026-12-24-the-hook-that-blocked-a-repeated-check-is-gone.md"
+        },
+        {
+          "change_type": "changed",
+          "title": "The naming reviewer compares names, runs on Sonnet, and logs the kind of each clash",
+          "description": "domain-language-reviewer lists what each word and glossary entry stands for before it judges, runs on Sonnet in place of Haiku, and its finding rows carry the kind of clash.",
+          "note": "2026-12-24-the-naming-reviewer-compares-names-and-runs-on-sonnet.md"
+        },
+        {
+          "change_type": "changed",
+          "title": "The phase stop names every problem left open",
+          "description": "The stop asks first for every problem found and left open, then for what could not be settled.",
+          "note": "2026-12-24-the-phase-stop-names-every-problem-left-open.md"
+        },
+        {
+          "change_type": "removed",
+          "title": "The phase stop walks the change in place of the file sorter",
+          "description": "/code ends a phase with 3 to 6 stops it picks itself, and no longer invokes /stage.",
+          "note": "2026-12-24-the-phase-stop-walks-the-change-in-place-of-the.md"
+        },
+        {
+          "change_type": "removed",
+          "title": "The phase tick is a one-line plan edit and no script gates it",
+          "description": "/code ticks a phase with a plain edit, and no script asks for a check, a credit, a recap or closed boxes.",
+          "note": "2026-12-24-the-phase-tick-is-a-one-line-plan-edit-and-no.md"
+        },
+        {
+          "change_type": "removed",
+          "title": "The quality read keeps its moves and drops its record file",
+          "description": "The builder still reviews each phase's diff, and writes no quality-read record.",
+          "note": "2026-12-24-the-quality-read-keeps-its-moves-and-drops-its.md"
+        },
+        {
+          "change_type": "removed",
+          "title": "The scripts no lean run calls are removed",
+          "description": "The scripts and verbs no run calls once both lean cuts are joined are gone.",
+          "note": "2026-12-24-the-scripts-no-lean-run-calls-are-removed.md"
+        },
+        {
+          "change_type": "removed",
+          "title": "The stop after a phase is short and lives in the skill",
+          "description": "The phase stop says what changed, what to read first and what is uncertain; the separate block file is gone.",
+          "note": "2026-12-24-the-stop-after-a-phase-is-short-and-lives-in-the.md"
+        },
+        {
+          "change_type": "changed",
+          "title": "The turn-end hook runs Prettier only where the repo runs it",
+          "description": "A .prettierrc alone no longer makes format_changed.py reformat changed files; a package script, lint-staged, a commit hook or a make target must name Prettier.",
+          "note": "2026-12-24-the-turn-end-hook-runs-prettier-only-where-the-repo.md"
+        },
+        {
+          "change_type": "changed",
+          "title": "The walk is written once, in the hunk notes",
+          "description": "A phase stop no longer repeats the walk in the stop file and the reply; the reply lists each stop on one line.",
+          "note": "2026-12-24-the-walk-is-written-once-in-the-hunk-notes.md"
+        }
+      ]
+    },
+    {
+      "tag": "v2.1.0",
+      "date": "2026-12-25",
+      "week": "2026-12-21",
+      "notes": [
+        {
+          "change_type": "fixed",
+          "title": "A bare /code finds the plan on a branch named by issue number",
+          "description": "With no argument, the plan lookup takes the one docs/plans folder the branch added when no folder carries the branch's name.",
+          "note": "2026-12-25-a-bare-code-finds-the-plan-on-a-branch-named-by.md"
+        },
+        {
+          "change_type": "fixed",
+          "title": "A /code stop names its task",
+          "description": "The stop file of /code names its task, and a new session takes nothing from another task's stop or run notes.",
+          "note": "2026-12-25-a-code-stop-names-its-task.md"
+        },
+        {
+          "change_type": "fixed",
+          "title": "A skill the user types is counted",
+          "description": "The skill usage log gets a row for a skill the user types, not only for one the model starts.",
+          "note": "2026-12-25-a-skill-the-user-types-is-counted.md"
+        },
+        {
+          "change_type": "fixed",
+          "title": "/commit finds Stripe and Anthropic keys before they are committed",
+          "description": "The secret scan in /commit now stops on Stripe, Anthropic and OpenAI project keys.",
+          "note": "2026-12-25-commit-finds-stripe-and-anthropic-keys-before-they.md"
+        },
+        {
+          "change_type": "fixed",
+          "title": "Review rows are written in one call per round, in both texts",
+          "description": "The two texts on review rows agree: one plain command per row, all rows of a round in one Bash call.",
+          "note": "2026-12-25-review-rows-are-written-in-one-call-per-round-in.md"
+        },
+        {
+          "change_type": "fixed",
+          "title": "The caller search reads the toolkit it belongs to",
+          "description": "callers.py searches the toolkit checkout it is in, not a fixed older clone in the home folder.",
+          "note": "2026-12-25-the-caller-search-reads-the-toolkit-it-belongs-to.md"
+        },
+        {
+          "change_type": "fixed",
+          "title": "The copy search says when it did not run",
+          "description": "branch-prep and audit-prep say that no copy search ran when jscpd wrote no report, with its error line.",
+          "note": "2026-12-25-the-copy-search-says-when-it-did-not-run.md"
+        },
+        {
+          "change_type": "changed",
+          "title": "The fixes' own tests run before the second review",
+          "description": "The close runs the tests the fixes added or changed, once, before the second review reads them.",
+          "note": "2026-12-25-the-fixes-own-tests-run-before-the-second-review.md"
+        },
+        {
+          "change_type": "fixed",
+          "title": "The resume check names no deleted script",
+          "description": "The two messages of the /code resume check no longer name phase_start.py, which is deleted.",
+          "note": "2026-12-25-the-resume-check-names-no-deleted-script.md"
+        },
+        {
+          "change_type": "fixed",
+          "title": "The review relay reads only the review's own stop",
+          "description": "code_relay.py reads only review-stop.md, so an old /code stop is never shown as a review's result.",
+          "note": "2026-12-25-the-review-relay-reads-only-the-review-s-own-stop.md"
+        }
+      ]
+    },
+    {
+      "tag": "v2.2.0",
+      "date": "2026-12-25",
+      "week": "2026-12-21",
+      "notes": [
+        {
+          "change_type": "fixed",
+          "title": "A wait for a resumed agent never returns its old report",
+          "description": "code_wait.py agent returned the report from before a resume as the answer to it when no earlier wait had printed that report; it now waits for a report newer than the last message to the agent.",
+          "note": "2026-12-25-a-wait-for-a-resumed-agent-never-returns-its-old.md"
+        },
+        {
+          "change_type": "removed",
+          "title": "Script code that nothing calls is gone",
+          "description": "About 2,800 lines of script code that no script, hook, skill or agent calls are gone, with the tests that tested only them. Nothing that runs changes.",
+          "note": "2026-12-25-script-code-that-nothing-calls-is-gone.md"
+        },
+        {
+          "change_type": "changed",
+          "title": "The architect's helper placement comes from the shared rule",
+          "description": "The architect's helper placement line is filled from the shared rule file the coder and the structure reviewer use, so one edit changes all three.",
+          "note": "2026-12-25-the-architect-s-helper-placement-comes-from-the.md"
+        },
+        {
+          "change_type": "removed",
+          "title": "The branch row no longer reports a full check that nothing records",
+          "description": "Every branch row since 2.0.0 said full_check null and named it as failed, because the script that wrote the receipt is gone; the field and its reader are deleted.",
+          "note": "2026-12-25-the-branch-row-no-longer-reports-a-full-check-that.md"
+        },
+        {
+          "change_type": "changed",
+          "title": "The memory cap lets name lookups through and caps uv run pytest on a file",
+          "description": "command -v pytest, which vitest and pgrep pytest run no test and pass now; uv run pytest <file> gets the memory cap added instead of a refusal.",
+          "note": "2026-12-25-the-memory-cap-lets-name-lookups-through-and-caps.md"
+        },
+        {
+          "change_type": "changed",
+          "title": "The phase stop opens with what is new and names what was not checked",
+          "description": "The stop after a phase opens with what is new in the code and names up to three cases that the builder did not check.",
+          "note": "2026-12-25-the-phase-stop-opens-with-what-is-new-and-names.md"
+        }
+      ]
     }
   ],
   "lines": [
@@ -2128,6 +2647,54 @@
       "line": "v1.18",
       "tags": [
         "v1.18.0"
+      ],
+      "tickets": null,
+      "withheld": false,
+      "usd": null,
+      "usd_status": "no_data",
+      "prompts": null,
+      "minutes": null,
+      "caught_before_merge": null,
+      "reached_pr_or_prod": null,
+      "escape_status": "no_data",
+      "deltas": null
+    },
+    {
+      "line": "v2.0",
+      "tags": [
+        "v2.0.0"
+      ],
+      "tickets": null,
+      "withheld": false,
+      "usd": null,
+      "usd_status": "no_data",
+      "prompts": null,
+      "minutes": null,
+      "caught_before_merge": null,
+      "reached_pr_or_prod": null,
+      "escape_status": "no_data",
+      "deltas": null
+    },
+    {
+      "line": "v2.1",
+      "tags": [
+        "v2.1.0"
+      ],
+      "tickets": null,
+      "withheld": false,
+      "usd": null,
+      "usd_status": "no_data",
+      "prompts": null,
+      "minutes": null,
+      "caught_before_merge": null,
+      "reached_pr_or_prod": null,
+      "escape_status": "no_data",
+      "deltas": null
+    },
+    {
+      "line": "v2.2",
+      "tags": [
+        "v2.2.0"
       ],
       "tickets": null,
       "withheld": false,

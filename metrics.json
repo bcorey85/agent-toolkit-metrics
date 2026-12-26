@@ -2351,6 +2351,216 @@
           "note": "2026-12-25-the-phase-stop-opens-with-what-is-new-and-names.md"
         }
       ]
+    },
+    {
+      "tag": "v2.3.0",
+      "date": "2026-12-25",
+      "week": "2026-12-21",
+      "notes": [
+        {
+          "change_type": "fixed",
+          "title": "A command that a check's description quotes is not run",
+          "description": "The dry run, the plan check and the gate commands take the command after the dash, never one that the words before it quote.",
+          "note": "2026-12-25-a-command-that-a-check-s-description-quotes-is-not.md"
+        },
+        {
+          "change_type": "fixed",
+          "title": "A file read in round one no longer blocks the credit of round two",
+          "description": "Round two asks for the diff of every owned file; one that all of round one read and no fix changed is not unread.",
+          "note": "2026-12-25-a-file-read-in-round-one-no-longer-blocks-the.md"
+        },
+        {
+          "change_type": "fixed",
+          "title": "A plan decision without a sign-off cannot settle what a criterion means",
+          "description": "The close asks the user before its fixes when the plan changed what a ticket criterion covers and no sign-off is recorded.",
+          "note": "2026-12-25-a-plan-decision-without-a-sign-off-cannot-settle.md"
+        },
+        {
+          "change_type": "fixed",
+          "title": "A review fix adds to a frozen record and asks before it rewords the glossary",
+          "description": "A review fix adds a dated line to an older decision record and holds a new glossary wording for the user.",
+          "note": "2026-12-25-a-review-fix-adds-to-a-frozen-record-and-asks.md"
+        },
+        {
+          "change_type": "changed",
+          "title": "Every message to the user fits one laptop screen",
+          "description": "At most 30 terminal lines, about 200 words. The rest goes in a file that the message names; asks, failures and uncertain points keep their line.",
+          "note": "2026-12-25-every-message-to-the-user-fits-one-laptop-screen.md"
+        },
+        {
+          "change_type": "removed",
+          "title": "Five checks for separate coder agents are gone",
+          "description": "The hook check on a coder agent's hand-back and four hook checks on a code-fork that runs /code are gone, about 5,800 lines of script code. Since 2.0.0 /code builds in the main session, so these checks had nothing left to check.",
+          "note": "2026-12-25-five-checks-for-separate-coder-agents-are-gone.md"
+        },
+        {
+          "change_type": "changed",
+          "title": "Planning settles its own decisions and asks for approvals once, at the end",
+          "description": "/eng-spec settles its own planning decisions and asks for the approvals that are the user's in one message at the end, beside at most seven settled decisions that would be costly if wrong.",
+          "note": "2026-12-25-planning-asks-the-user-only-what-is-theirs-in-one.md"
+        },
+        {
+          "change_type": "added",
+          "title": "Planning interviews the user about what they want, before the design",
+          "description": "/eng-spec asks what the user wants before the design: one message with what surprised it and at most three open questions about concrete cases, and no message when the ticket leaves nothing open.",
+          "note": "2026-12-25-planning-interviews-the-user-about-what-they-want.md"
+        },
+        {
+          "change_type": "changed",
+          "title": "Planning talks a ticket through instead of asking a list of questions",
+          "description": "Phase 5 of /eng-spec lays out the areas where the user's view matters, the user picks the ones they care about, and those are talked through, in place of a message with up to three questions.",
+          "note": "2026-12-25-planning-talks-a-ticket-through-instead-of-asking.md"
+        },
+        {
+          "change_type": "fixed",
+          "title": "The close's walk lands in hunk",
+          "description": "The close loads the whole branch into the open hunk window before it posts its walk, so the stops land on committed and staged code.",
+          "note": "2026-12-25-the-close-s-walk-lands-in-hunk.md"
+        },
+        {
+          "change_type": "changed",
+          "title": "The docs reviewer runs on Sonnet",
+          "description": "The docs reviewer runs on Sonnet in place of Haiku: on real changes it names twice as many of the false docs lines that had got through, with fewer false finds.",
+          "note": "2026-12-25-the-docs-reviewer-runs-on-sonnet.md"
+        },
+        {
+          "change_type": "changed",
+          "title": "The plan reviewer looks for dead code and doubled rules that the plan orders",
+          "description": "The plan reviewer looks for dead code the plan orders and for a rule the plan has written twice. Repaired by those finds, plans led to about half the structure faults in the finished code.",
+          "note": "2026-12-25-the-plan-reviewer-looks-for-dead-code-and-doubled.md"
+        },
+        {
+          "change_type": "fixed",
+          "title": "The planning dry run leaves a command in a note alone",
+          "description": "The dry run and the plan check take an item's own command, never one that a note in brackets names.",
+          "note": "2026-12-25-the-planning-dry-run-leaves-a-command-in-a-note.md"
+        },
+        {
+          "change_type": "fixed",
+          "title": "The snapshot script prints the tree id without quotation marks",
+          "description": "worktree_snapshot.py prints the bare tree id, as the close's text says, so a shell can compare it and git can read it.",
+          "note": "2026-12-25-the-snapshot-script-prints-the-tree-id-without.md"
+        }
+      ]
+    },
+    {
+      "tag": "v2.4.0",
+      "date": "2026-12-25",
+      "week": "2026-12-21",
+      "notes": [
+        {
+          "change_type": "changed",
+          "title": "One yes in planning covers the build's checks against an outside account",
+          "description": "/eng-spec asks once for every check that touches an outside account or needs a secret key; /code runs them on that yes and never without one.",
+          "note": "2026-12-25-one-yes-in-planning-covers-the-build-s-checks.md"
+        },
+        {
+          "change_type": "changed",
+          "title": "Planning messages repeat less and promise no approval step",
+          "description": "In /eng-spec the product is explained once, running work is named only when the user must wait or act, and no message promises a plan to approve.",
+          "note": "2026-12-25-planning-messages-say-less-between-the-questions.md"
+        },
+        {
+          "change_type": "fixed",
+          "title": "Planning research skips the ticket when the folder is given as a full path",
+          "description": "goal_blind_research.py names the excluded folders from the repo root, because a full path in the search pattern excludes nothing.",
+          "note": "2026-12-25-planning-research-skips-the-ticket-when-the-folder.md"
+        },
+        {
+          "change_type": "changed",
+          "title": "Planning says what is left when a case stops or goes to a person",
+          "description": "When /eng-spec talks a design through, a stop or a hand-over to a person comes with what they can do then and what the product does no more.",
+          "note": "2026-12-25-planning-says-what-is-left-when-a-case-stops-or.md"
+        },
+        {
+          "change_type": "changed",
+          "title": "The architect writes the plan file once and the session makes every later edit",
+          "description": "In /eng-spec the architect writes spec.md itself, once, and returns its path. Gaps, rulings and repairs are edits of the main session, never a new message to the architect.",
+          "note": "2026-12-25-the-architect-writes-the-plan-file-once-and-the.md"
+        },
+        {
+          "change_type": "fixed",
+          "title": "The planning conversation and the one-screen messages agree with themselves",
+          "description": "Instructions that disagreed in the planning conversation, and four things the one-screen messages left only in a file.",
+          "note": "2026-12-25-the-planning-conversation-and-the-one-screen.md"
+        },
+        {
+          "change_type": "changed",
+          "title": "The research file before a plan is a map",
+          "description": "The research file of /eng-spec says where things are and what no single place shows, in at most 800 words, and the architect is told what it may take from it without checking.",
+          "note": "2026-12-25-the-research-file-before-a-plan-is-a-map.md"
+        },
+        {
+          "change_type": "changed",
+          "title": "The stop and close messages name every open point",
+          "description": "The reply at a phase stop and the last message of a close each have a form of their own, with a line for every open point.",
+          "note": "2026-12-25-the-stop-and-close-messages-name-every-open-point.md"
+        },
+        {
+          "change_type": "fixed",
+          "title": "The stop writer accepts the run notes",
+          "description": "write_stop.py writes run-notes.txt, which every /code run keeps, and no longer lists two files that nothing writes.",
+          "note": "2026-12-25-the-stop-writer-accepts-the-run-notes.md"
+        },
+        {
+          "change_type": "changed",
+          "title": "You decide the rest is a yes to all in planning",
+          "description": "After \"you decide\", \"you decide the rest\" or \"I don't care\", /eng-spec asks only what needs its own yes, changed ticket lines among it, and lists every other open point as a line to check.",
+          "note": "2026-12-25-you-decide-the-rest-is-a-yes-to-all-in-planning.md"
+        }
+      ]
+    },
+    {
+      "tag": "v2.5.0",
+      "date": "2026-12-26",
+      "week": "2026-12-21",
+      "notes": [
+        {
+          "change_type": "changed",
+          "title": "Each open point is one row in a stop or close message",
+          "description": "Each point in a stop or close message is one row of at most 75 characters. Points that an earlier stop named may be counted on one row.",
+          "note": "2026-12-25-each-open-point-is-one-row-in-a-stop-or-close.md"
+        }
+      ]
+    },
+    {
+      "tag": "v2.6.0",
+      "date": "2026-12-26",
+      "week": "2026-12-21",
+      "notes": [
+        {
+          "change_type": "changed",
+          "title": "In round 1 a second reader checks a plan for dead code and copied rules",
+          "description": "The checks for dead code and for rules written twice move from the plan reviewer to a second agent that reads the finished plan for these two only. In its test it missed the bar by one find, 27 of 35 where 28 were asked.",
+          "note": "2026-12-25-in-round-1-a-second-reader-checks-a-plan-for-dead.md"
+        }
+      ]
+    },
+    {
+      "tag": "v2.7.0",
+      "date": "2026-12-26",
+      "week": "2026-12-21",
+      "notes": [
+        {
+          "change_type": "added",
+          "title": "Planning, the ticket pull and each stop show how large the change is",
+          "description": "A ticket that is too large to review shows before the build. From 1,000 changed lines of feature code on, planning proposes several pull requests when parts can ship alone, the ticket pull names those parts, and each stop of a build compares the branch with the estimate.",
+          "note": "2026-12-25-planning-the-ticket-pull-and-each-stop-show-the-size.md"
+        }
+      ]
+    },
+    {
+      "tag": "v2.8.0",
+      "date": "2026-12-26",
+      "week": "2026-12-21",
+      "notes": [
+        {
+          "change_type": "added",
+          "title": "List waiting phase and close stops across worktrees",
+          "description": "Run waiting-stops to see which phase reviews, close decisions and cleanup approvals need a reply, oldest first.",
+          "note": "2026-12-25-list-waiting-phase-stops-across-worktrees.md"
+        }
+      ]
     }
   ],
   "lines": [
@@ -2695,6 +2905,102 @@
       "line": "v2.2",
       "tags": [
         "v2.2.0"
+      ],
+      "tickets": null,
+      "withheld": false,
+      "usd": null,
+      "usd_status": "no_data",
+      "prompts": null,
+      "minutes": null,
+      "caught_before_merge": null,
+      "reached_pr_or_prod": null,
+      "escape_status": "no_data",
+      "deltas": null
+    },
+    {
+      "line": "v2.3",
+      "tags": [
+        "v2.3.0"
+      ],
+      "tickets": null,
+      "withheld": false,
+      "usd": null,
+      "usd_status": "no_data",
+      "prompts": null,
+      "minutes": null,
+      "caught_before_merge": null,
+      "reached_pr_or_prod": null,
+      "escape_status": "no_data",
+      "deltas": null
+    },
+    {
+      "line": "v2.4",
+      "tags": [
+        "v2.4.0"
+      ],
+      "tickets": null,
+      "withheld": false,
+      "usd": null,
+      "usd_status": "no_data",
+      "prompts": null,
+      "minutes": null,
+      "caught_before_merge": null,
+      "reached_pr_or_prod": null,
+      "escape_status": "no_data",
+      "deltas": null
+    },
+    {
+      "line": "v2.5",
+      "tags": [
+        "v2.5.0"
+      ],
+      "tickets": null,
+      "withheld": false,
+      "usd": null,
+      "usd_status": "no_data",
+      "prompts": null,
+      "minutes": null,
+      "caught_before_merge": null,
+      "reached_pr_or_prod": null,
+      "escape_status": "no_data",
+      "deltas": null
+    },
+    {
+      "line": "v2.6",
+      "tags": [
+        "v2.6.0"
+      ],
+      "tickets": null,
+      "withheld": false,
+      "usd": null,
+      "usd_status": "no_data",
+      "prompts": null,
+      "minutes": null,
+      "caught_before_merge": null,
+      "reached_pr_or_prod": null,
+      "escape_status": "no_data",
+      "deltas": null
+    },
+    {
+      "line": "v2.7",
+      "tags": [
+        "v2.7.0"
+      ],
+      "tickets": null,
+      "withheld": false,
+      "usd": null,
+      "usd_status": "no_data",
+      "prompts": null,
+      "minutes": null,
+      "caught_before_merge": null,
+      "reached_pr_or_prod": null,
+      "escape_status": "no_data",
+      "deltas": null
+    },
+    {
+      "line": "v2.8",
+      "tags": [
+        "v2.8.0"
       ],
       "tickets": null,
       "withheld": false,

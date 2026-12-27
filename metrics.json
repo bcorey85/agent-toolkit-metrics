@@ -2561,6 +2561,50 @@
           "note": "2026-12-25-list-waiting-phase-stops-across-worktrees.md"
         }
       ]
+    },
+    {
+      "tag": "v2.8.1",
+      "date": "2026-12-26",
+      "week": "2026-12-21",
+      "notes": [
+        {
+          "change_type": "fixed",
+          "title": "Ask about each changed ticket promise before handoff",
+          "description": "Planning compares the promised results with the final plan and puts every change the user must rule on into one numbered question.",
+          "note": "2026-12-26-ask-about-each-changed-ticket-promise-before.md"
+        },
+        {
+          "change_type": "fixed",
+          "title": "The planning dry run shows the output behind each RED",
+          "description": "A missing tool behind a task runner can now read ENV. RED includes a line of evidence for the planner to judge, even when no test exists yet.",
+          "note": "2026-12-26-the-planning-dry-run-requires-evidence-before.md"
+        }
+      ]
+    },
+    {
+      "tag": "v2.9.0",
+      "date": "2026-12-26",
+      "week": "2026-12-21",
+      "notes": [
+        {
+          "change_type": "changed",
+          "title": "A plan starts with one working result",
+          "description": "Plans start with the simplest working result. The builder marks safe cases left for later, cleans up and stops for the reader. Close settles the remaining cases.",
+          "note": "2026-12-26-a-plan-starts-with-one-working-result.md"
+        },
+        {
+          "change_type": "changed",
+          "title": "Temporary review notes at phase stops",
+          "description": "A phase walk puts short numbered comments beside the change. The reader or builder removes them before staging. The final branch walk stays in hunk.",
+          "note": "2026-12-26-temporary-review-notes-at-phase-stops.md"
+        },
+        {
+          "change_type": "changed",
+          "title": "The opening of a planning talk carries the fact that could change a yes",
+          "description": "Beside its first proposal for each area the planner puts the known fact most likely to change the answer, such as a dead end or a safeguard that already runs.",
+          "note": "2026-12-26-the-opening-of-a-planning-talk-carries-the.md"
+        }
+      ]
     }
   ],
   "lines": [
@@ -3000,7 +3044,24 @@
     {
       "line": "v2.8",
       "tags": [
-        "v2.8.0"
+        "v2.8.0",
+        "v2.8.1"
+      ],
+      "tickets": null,
+      "withheld": false,
+      "usd": null,
+      "usd_status": "no_data",
+      "prompts": null,
+      "minutes": null,
+      "caught_before_merge": null,
+      "reached_pr_or_prod": null,
+      "escape_status": "no_data",
+      "deltas": null
+    },
+    {
+      "line": "v2.9",
+      "tags": [
+        "v2.9.0"
       ],
       "tickets": null,
       "withheld": false,

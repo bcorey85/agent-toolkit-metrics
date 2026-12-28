@@ -214,6 +214,19 @@
       "caught_before_merge": null,
       "reached_pr_or_prod": null,
       "escape_status": "no_data"
+    },
+    {
+      "week": "2026-12-28",
+      "thin": false,
+      "tickets": null,
+      "withheld": false,
+      "usd": null,
+      "usd_status": "no_data",
+      "prompts": null,
+      "minutes": null,
+      "caught_before_merge": null,
+      "reached_pr_or_prod": null,
+      "escape_status": "no_data"
     }
   ],
   "releases": [
@@ -2605,6 +2618,238 @@
           "note": "2026-12-26-the-opening-of-a-planning-talk-carries-the.md"
         }
       ]
+    },
+    {
+      "tag": "v2.10.0",
+      "date": "2026-12-27",
+      "week": "2026-12-21",
+      "notes": [
+        {
+          "change_type": "changed",
+          "title": "A plan names the steps a new piece shares with the nearest existing one",
+          "description": "Each new unit's Reuse Map line names the nearest existing piece, the steps the two share and the one place where those steps will stand, in place of a reason why nothing covers it.",
+          "note": "2026-12-27-a-plan-names-the-steps-a-new-piece-shares-with-the.md"
+        }
+      ]
+    },
+    {
+      "tag": "v2.11.0",
+      "date": "2026-12-27",
+      "week": "2026-12-21",
+      "notes": [
+        {
+          "change_type": "changed",
+          "title": "A ticket holds behavior only and never dictates code",
+          "description": "A ticket holds only behavior: /create-ticket writes no files, internal names, tables, libraries or designs, and /eng-spec takes such a line in a ticket as a decision to restate, not as a requirement.",
+          "note": "2026-12-27-a-ticket-holds-behavior-only-and-never-dictates.md"
+        }
+      ]
+    },
+    {
+      "tag": "v2.12.0",
+      "date": "2026-12-27",
+      "week": "2026-12-21",
+      "notes": [
+        {
+          "change_type": "fixed",
+          "title": "Three rough edges from the first run through the new stops",
+          "description": "A ticket with no tracker no longer sends the close to Jira. A phase stop names the command for a fresh session. A review note goes above a function's own comment.",
+          "note": "2026-12-26-the-first-run-through-the-new-stops.md"
+        },
+        {
+          "change_type": "changed",
+          "title": "The planner walks the ticket's examples through its proposal",
+          "description": "In each turn of a planning talk the planner follows the examples in the ticket through what it proposes, so that a proposal that fails one of them is seen before the yes.",
+          "note": "2026-12-26-the-planner-walks-the-ticket-s-examples.md"
+        }
+      ]
+    },
+    {
+      "tag": "v2.13.0",
+      "date": "2026-12-27",
+      "week": "2026-12-21",
+      "notes": [
+        {
+          "change_type": "changed",
+          "title": "The close's walk sits in the code too",
+          "description": "The walk at the end of a branch uses the same temporary numbered comments as a phase stop, in place of notes in hunk. The close removes them before it edits, stages, commits or cleans up.",
+          "note": "2026-12-27-the-close-s-walk-sits-in-the-code-too.md"
+        }
+      ]
+    },
+    {
+      "tag": "v2.14.0",
+      "date": "2026-12-28",
+      "week": "2026-12-28",
+      "notes": [
+        {
+          "change_type": "fixed",
+          "title": "Bare issue numbers use the checkout, and the planning dry run flags broken mise shims",
+          "description": "A bare issue number defaults to the checkout's GitHub origin. A tool that mise cannot start through its shim reads ENV, not RED.",
+          "note": "2026-12-27-a-bare-issue-number-uses-the-current-checkout-s.md"
+        },
+        {
+          "change_type": "fixed",
+          "title": "npm view and npm info are not test runs",
+          "description": "A package lookup that names a test runner, such as npm view vitest, was refused as a test run. Lookups now pass; test runs are judged as before.",
+          "note": "2026-12-27-npm-view-and-npm-info-are-not-test-runs.md"
+        },
+        {
+          "change_type": "removed",
+          "title": "Two lines about deleted scripts are gone",
+          "description": "The main session was told about peers named 'child of <name>', and the coder about a reading list. The scripts that made both were deleted on 2026-12-22.",
+          "note": "2026-12-27-two-lines-about-deleted-scripts-are-gone.md"
+        }
+      ]
+    },
+    {
+      "tag": "v2.15.0",
+      "date": "2026-12-28",
+      "week": "2026-12-28",
+      "notes": [
+        {
+          "change_type": "changed",
+          "title": "A manual check writes only to a database it created",
+          "description": "The plan verifier runs a check that writes to a database only on a scratch one, after it read the open connection's database name. Otherwise the item is left to a person.",
+          "note": "2026-12-27-a-manual-check-writes-only-to-a-scratch-database.md"
+        }
+      ]
+    },
+    {
+      "tag": "v2.16.0",
+      "date": "2026-12-28",
+      "week": "2026-12-28",
+      "notes": [
+        {
+          "change_type": "changed",
+          "title": "A plan's size is added up from its files, and one overrun corrects the rest",
+          "description": "A plan estimates feature lines file by file from the length of a like file. /code raises the estimates that are left when the phases so far ran over, and asks about the size once.",
+          "note": "2026-12-27-a-plan-s-size-is-added-up-from-its-files.md"
+        },
+        {
+          "change_type": "changed",
+          "title": "An open ask stays off unrelated replies",
+          "description": "display.md: an unchanged ask or command is not repeated on a reply about something else. It comes back at the next stop, or when the work cannot go on without it.",
+          "note": "2026-12-27-an-open-ask-stays-off-unrelated-replies.md"
+        },
+        {
+          "change_type": "changed",
+          "title": "Code keeps one version of each thing before a phase stops",
+          "description": "/code ends each phase by opening every pair the helper search lists and keeping one version, or naming the rule that keeps two; the search now covers test helpers and prints one line for each new place, naming what it may repeat.",
+          "note": "2026-12-27-code-keeps-one-version-of-each-thing-before-a.md"
+        },
+        {
+          "change_type": "changed",
+          "title": "Planning asks only in the talk and at the end",
+          "description": "/eng-spec asks for a permission in the Phase 5 talk or in Phase 7, and no progress message between them names an ask.",
+          "note": "2026-12-27-planning-asks-only-in-the-talk-and-at-the-end.md"
+        }
+      ]
+    },
+    {
+      "tag": "v2.17.0",
+      "date": "2026-12-28",
+      "week": "2026-12-28",
+      "notes": [
+        {
+          "change_type": "fixed",
+          "title": "log-review-finding refuses wrong-shaped finding_id and run_id values",
+          "description": "Passing a doubled prefix such as finding_id=finding_id=<hex> or any non-hex id now exits 1 with the expected form instead of writing an unjoinable row.",
+          "note": "2026-12-27-log-review-finding-refuses-wrong-shaped-ids.md"
+        },
+        {
+          "change_type": "fixed",
+          "title": "A builder reports a plan impact, and /code alone says who rules on it",
+          "description": "coder-core no longer sends every AC change to the user; it stops dependent work and reports, and /code \u00a7 Plan impacts says who rules.",
+          "note": "2026-12-28-a-builder-reports-a-plan-impact-and-code-says-who.md"
+        },
+        {
+          "change_type": "fixed",
+          "title": "A sign-off may also stand in the plan's summary",
+          "description": "The global rule no longer says that a sign-off goes only in the plan's decision log, because the plan template asks for it in the summary too.",
+          "note": "2026-12-28-a-sign-off-may-also-stand-in-the-plan-s-summary.md"
+        },
+        {
+          "change_type": "fixed",
+          "title": "Close branch no longer commits kept files or refreshed tickets before Step 2",
+          "description": "Step 1 of /close-branch leaves moved extra files and refreshed 00-ticket.md comments uncommitted on disk until Step 7 so an interactive close never commits before user approval.",
+          "note": "2026-12-28-close-branch-no-early-commit-before-approval.md"
+        },
+        {
+          "change_type": "fixed",
+          "title": "Code excludes subagent check scope from coder-core inheritance",
+          "description": "/code keeps its own check scope (changed code, unchanged callers, changed screens, whole suites left to CI) instead of inheriting coder-core's changed-files-only limit.",
+          "note": "2026-12-28-code-excludes-subagent-check-scope-from-coder-core.md"
+        },
+        {
+          "change_type": "fixed",
+          "title": "Coder core keeps tests for plan-named wording",
+          "description": "The deletion rule in coder-core/SKILL.md now bans pinning wording only when no AC or plan names it, matching the requirement to test every stated behavior.",
+          "note": "2026-12-28-coder-core-keeps-tests-for-plan-named-wording.md"
+        },
+        {
+          "change_type": "fixed",
+          "title": "Orchestration limits sibling worktrees to non-bare repos",
+          "description": "orchestration.md now scopes sibling worktree paths to non-bare repos so bare-layout repos follow CLAUDE.md's inside-<dir>/<name> layout.",
+          "note": "2026-12-28-orchestration-limits-sibling-worktrees-to-non-bare-repos.md"
+        },
+        {
+          "change_type": "fixed",
+          "title": "The planning interview records a relayed answer as one",
+          "description": "A lane that gets the user's answer through another session writes down the relayed answer, dated, with who gave it, not words it never saw.",
+          "note": "2026-12-28-the-planning-interview-records-a-relayed-answer-as-one.md"
+        }
+      ]
+    },
+    {
+      "tag": "v2.18.0",
+      "date": "2026-12-28",
+      "week": "2026-12-28",
+      "notes": [
+        {
+          "change_type": "fixed",
+          "title": "A review stop is cut to one screen before it is written",
+          "description": "The review fork cuts its stop to one screen when it writes it, so a word-for-word relay no longer breaks the one-screen rule.",
+          "note": "2026-12-27-a-review-stop-is-cut-to-one-screen-before-it-is.md"
+        },
+        {
+          "change_type": "fixed",
+          "title": "Planning lists a test only where the plan format wants one",
+          "description": "The coverage sweep and the criteria drafter no longer contradict the files that say which criteria get a listed test and in which section a criterion stands.",
+          "note": "2026-12-27-planning-lists-a-test-only-where-the-plan-format.md"
+        },
+        {
+          "change_type": "fixed",
+          "title": "Reviewers and the review loop no longer hold rules they cannot both obey",
+          "description": "Seven pairs of contradicting rules in the reviewer texts and the review loop are ended by narrowing or deleting one side of each.",
+          "note": "2026-12-27-reviewers-and-the-review-loop-no-longer-hold-rules.md"
+        },
+        {
+          "change_type": "changed",
+          "title": "Only the happy path of a ticket AC requires a test",
+          "description": "Only a ticket AC requires a test: one, for its happy path. A behavior or criterion that the plan adds requires none, and no reviewer may ask for one.",
+          "note": "2026-12-28-only-the-happy-path-of-a-ticket-ac-requires-a-test.md"
+        }
+      ]
+    },
+    {
+      "tag": "v2.19.0",
+      "date": "2026-12-28",
+      "week": "2026-12-28",
+      "notes": [
+        {
+          "change_type": "changed",
+          "title": "The builder, planner and structure reviewer read the stack rules themselves",
+          "description": "The builder reads each stack rule file that fits its files before the first edit, and the planner and structure reviewer read the frontend one: Claude Code does not load them for many shell reads and writes.",
+          "note": "2026-12-28-the-builder-planner-and-structure-reviewer-read.md"
+        },
+        {
+          "change_type": "changed",
+          "title": "The user's written frontend rules reach the planner and the builder",
+          "description": "The user's written rules on where frontend code goes, on function names, on shared types and on tests at the HTTP boundary now stand in the files that the planner, builder and structure reviewer read.",
+          "note": "2026-12-28-the-user-s-written-frontend-rules-reach-the.md"
+        }
+      ]
     }
   ],
   "lines": [
@@ -3062,6 +3307,166 @@
       "line": "v2.9",
       "tags": [
         "v2.9.0"
+      ],
+      "tickets": null,
+      "withheld": false,
+      "usd": null,
+      "usd_status": "no_data",
+      "prompts": null,
+      "minutes": null,
+      "caught_before_merge": null,
+      "reached_pr_or_prod": null,
+      "escape_status": "no_data",
+      "deltas": null
+    },
+    {
+      "line": "v2.10",
+      "tags": [
+        "v2.10.0"
+      ],
+      "tickets": null,
+      "withheld": false,
+      "usd": null,
+      "usd_status": "no_data",
+      "prompts": null,
+      "minutes": null,
+      "caught_before_merge": null,
+      "reached_pr_or_prod": null,
+      "escape_status": "no_data",
+      "deltas": null
+    },
+    {
+      "line": "v2.11",
+      "tags": [
+        "v2.11.0"
+      ],
+      "tickets": null,
+      "withheld": false,
+      "usd": null,
+      "usd_status": "no_data",
+      "prompts": null,
+      "minutes": null,
+      "caught_before_merge": null,
+      "reached_pr_or_prod": null,
+      "escape_status": "no_data",
+      "deltas": null
+    },
+    {
+      "line": "v2.12",
+      "tags": [
+        "v2.12.0"
+      ],
+      "tickets": null,
+      "withheld": false,
+      "usd": null,
+      "usd_status": "no_data",
+      "prompts": null,
+      "minutes": null,
+      "caught_before_merge": null,
+      "reached_pr_or_prod": null,
+      "escape_status": "no_data",
+      "deltas": null
+    },
+    {
+      "line": "v2.13",
+      "tags": [
+        "v2.13.0"
+      ],
+      "tickets": null,
+      "withheld": false,
+      "usd": null,
+      "usd_status": "no_data",
+      "prompts": null,
+      "minutes": null,
+      "caught_before_merge": null,
+      "reached_pr_or_prod": null,
+      "escape_status": "no_data",
+      "deltas": null
+    },
+    {
+      "line": "v2.14",
+      "tags": [
+        "v2.14.0"
+      ],
+      "tickets": null,
+      "withheld": false,
+      "usd": null,
+      "usd_status": "no_data",
+      "prompts": null,
+      "minutes": null,
+      "caught_before_merge": null,
+      "reached_pr_or_prod": null,
+      "escape_status": "no_data",
+      "deltas": null
+    },
+    {
+      "line": "v2.15",
+      "tags": [
+        "v2.15.0"
+      ],
+      "tickets": null,
+      "withheld": false,
+      "usd": null,
+      "usd_status": "no_data",
+      "prompts": null,
+      "minutes": null,
+      "caught_before_merge": null,
+      "reached_pr_or_prod": null,
+      "escape_status": "no_data",
+      "deltas": null
+    },
+    {
+      "line": "v2.16",
+      "tags": [
+        "v2.16.0"
+      ],
+      "tickets": null,
+      "withheld": false,
+      "usd": null,
+      "usd_status": "no_data",
+      "prompts": null,
+      "minutes": null,
+      "caught_before_merge": null,
+      "reached_pr_or_prod": null,
+      "escape_status": "no_data",
+      "deltas": null
+    },
+    {
+      "line": "v2.17",
+      "tags": [
+        "v2.17.0"
+      ],
+      "tickets": null,
+      "withheld": false,
+      "usd": null,
+      "usd_status": "no_data",
+      "prompts": null,
+      "minutes": null,
+      "caught_before_merge": null,
+      "reached_pr_or_prod": null,
+      "escape_status": "no_data",
+      "deltas": null
+    },
+    {
+      "line": "v2.18",
+      "tags": [
+        "v2.18.0"
+      ],
+      "tickets": null,
+      "withheld": false,
+      "usd": null,
+      "usd_status": "no_data",
+      "prompts": null,
+      "minutes": null,
+      "caught_before_merge": null,
+      "reached_pr_or_prod": null,
+      "escape_status": "no_data",
+      "deltas": null
+    },
+    {
+      "line": "v2.19",
+      "tags": [
+        "v2.19.0"
       ],
       "tickets": null,
       "withheld": false,

@@ -3102,6 +3102,37 @@
           "note": "2026-12-30-one-close-is-one-round-and-a-run-row-measures-what.md"
         }
       ]
+    },
+    {
+      "tag": "v2.26.0",
+      "date": "2026-12-30",
+      "week": "2026-12-28",
+      "notes": [
+        {
+          "change_type": "changed",
+          "title": "code-reviewer is now bug-reviewer",
+          "description": "The reviewer of bugs, security, contracts and query cost is called bug-reviewer. Log rows with the old name count for the same reviewer.",
+          "note": "2026-12-30-code-reviewer-is-now-bug-reviewer.md"
+        },
+        {
+          "change_type": "changed",
+          "title": "Copies and names each get one reviewer that lists all it finds",
+          "description": "One reviewer lists copies in app code, another every name and word, each in one open look without the reviewer core; each item gets an end by the session that reads the list.",
+          "note": "2026-12-30-copies-and-names-each-get-one-reviewer-that-lists.md"
+        },
+        {
+          "change_type": "changed",
+          "title": "Five skills say the same in fewer words, and the word ceiling comes down",
+          "description": "Reasons, repeats and headings that give no order are out of /glossary, /list, /todos, /hillclimb and /drive. Every order, limit and exception stays. The ceiling on hand-written rule texts goes from 70,806 to 70,699 words, with the new lines of /peer-review counted in.",
+          "note": "2026-12-30-five-skills-say-the-same-in-fewer-words.md"
+        },
+        {
+          "change_type": "changed",
+          "title": "/peer-review looks for tests that pin a bug",
+          "description": "A pull request that changes a test file now also gets the test-reviewer. It looks for one thing only: tests that pin a bug, whose expected value is the wrong one.",
+          "note": "2026-12-30-peer-review-looks-for-tests-that-pin-a-bug.md"
+        }
+      ]
     }
   ],
   "lines": [
@@ -3815,6 +3846,22 @@
       "line": "v2.25",
       "tags": [
         "v2.25.0"
+      ],
+      "tickets": null,
+      "withheld": false,
+      "usd": null,
+      "usd_status": "no_data",
+      "prompts": null,
+      "minutes": null,
+      "caught_before_merge": null,
+      "reached_pr_or_prod": null,
+      "escape_status": "no_data",
+      "deltas": null
+    },
+    {
+      "line": "v2.26",
+      "tags": [
+        "v2.26.0"
       ],
       "tickets": null,
       "withheld": false,

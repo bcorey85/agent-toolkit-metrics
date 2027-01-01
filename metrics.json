@@ -1,5 +1,5 @@
 {
-  "data_through": "2026-12-28",
+  "data_through": "2027-01-01",
   "partial": {
     "week": "2026-12-14",
     "through": "2026-12-19"
@@ -3133,6 +3133,116 @@
           "note": "2026-12-30-peer-review-looks-for-tests-that-pin-a-bug.md"
         }
       ]
+    },
+    {
+      "tag": "v2.27.0",
+      "date": "2026-12-31",
+      "week": "2026-12-28",
+      "notes": [
+        {
+          "change_type": "changed",
+          "title": "A worktree session is a main session, lanes only in agent-evals",
+          "description": "Outside agent-evals, a session in a new ticket worktree is a main session: it asks the user itself and reports to nobody.",
+          "note": "2026-12-30-a-worktree-session-is-a-main-session-lanes-only-in.md"
+        },
+        {
+          "change_type": "fixed",
+          "title": "CLAUDE.md adds the fourth lane-messaging case from the lane brief",
+          "description": "Global CLAUDE.md now lists forwarding a user request typed in a lane pane as the fourth case for messaging the orchestrating session, matching lane-brief.md.",
+          "note": "2026-12-30-claude-md-adds-the-fourth-lane-messaging-case-from.md"
+        },
+        {
+          "change_type": "changed",
+          "title": "One word for an AC, and one sentence for a skill's heredoc in a worktree",
+          "description": "The ticket rule uses one word for an AC, and the worktree rule says what a skill's heredoc or chain means there.",
+          "note": "2026-12-30-one-word-for-an-ac-and-one-sentence-for-a-skill-s.md"
+        },
+        {
+          "change_type": "fixed",
+          "title": "/pr-comments reads the pull request you name",
+          "description": "/pr-comments with a pull request's number read the current branch's pull request all the same. Now it reads the named one, and works in the checkout on that branch.",
+          "note": "2026-12-30-pr-comments-reads-the-pull-request-you-name.md"
+        },
+        {
+          "change_type": "changed",
+          "title": "Four rules on tests, nits and open points stop contradicting each other",
+          "description": "In /peer-review only a test that pins a bug counts, whoever finds it. The test-reviewer keeps to the nit limit that the label check already enforces. In the close the two list reviewers get no open points.",
+          "note": "2026-12-30-rules-on-tests-nits-and-open-points-stop-contradicting.md"
+        },
+        {
+          "change_type": "changed",
+          "title": "The last criteria check of a close starts fresh and no longer waits for the app's own timers",
+          "description": "After the fixes the close sends a new plan-verifier with the verdicts so far and the fix diff, in place of waking the first one. An item that waits on a timer of the app is checked with that timer at seconds.",
+          "note": "2026-12-30-the-last-criteria-check-of-a-close-starts-fresh.md"
+        },
+        {
+          "change_type": "changed",
+          "title": "The conflicts that the last rule search found are settled in the text",
+          "description": "A blind search found 21 places where two rule texts disagree. Thirteen of them are settled here by a few words each. No wording was tried in a run.",
+          "note": "2026-12-30-the-last-rule-search-the-close-eng-spec-and-the.md"
+        },
+        {
+          "change_type": "changed",
+          "title": "A phase stop is written once and stays readable",
+          "description": "The full stop goes to stop.md in the breakdown page's form; the reply holds the result, each ask and check, and the next step. Each stop that passes its check is kept in the run folder.",
+          "note": "2026-12-31-a-phase-stop-is-written-once-and-stays-readable.md"
+        },
+        {
+          "change_type": "changed",
+          "title": "Hillclimb says the same in fewer words",
+          "description": "The hillclimb skill and its reader brief lost 367 words and no step, limit or safety line.",
+          "note": "2026-12-31-hillclimb-says-the-same-in-fewer-words.md"
+        },
+        {
+          "change_type": "removed",
+          "title": "The text for the four old closing phases is gone",
+          "description": "The text on plans that end in Refactor pass, Test audit, Verify pass and Recap is gone; one close pass replaced them on 2026-11-04.",
+          "note": "2026-12-31-the-text-for-the-four-old-closing-phases-is-gone.md"
+        },
+        {
+          "change_type": "added",
+          "title": "The user rules on a breakdown page before the plan",
+          "description": "Before a plan exists, the user edits one page with a home for each rule, value, list, message, state and name, and the build order. The plan, the build and the reviews are held to it.",
+          "note": "2026-12-31-the-user-rules-on-a-breakdown-page-before-the-plan.md"
+        }
+      ]
+    },
+    {
+      "tag": "v2.28.0",
+      "date": "2027-01-01",
+      "week": "2026-12-28",
+      "notes": [
+        {
+          "change_type": "changed",
+          "title": "A phase stop reads like the breakdown page and asks only what the user decides",
+          "description": "The page and the reply open with what is broken or needs the user, then show the signed code, what is not on the page, what was decided for them and what is not proven. A wording or a repeat of a ruling is no ask. The mark that waiting-stops reads stands at the end.",
+          "note": "2026-12-31-a-phase-stop-reads-like-the-breakdown-page-and-asks-only-what-the-user-decides.md"
+        },
+        {
+          "change_type": "changed",
+          "title": "Each line to the user starts with its point, in bold",
+          "description": "One line in display.md. In 18 metered replies the share of points that open their line in bold was 61 percent with it and 6 without, but one reply of nine keeps to it on every line.",
+          "note": "2026-12-31-each-line-to-the-user-starts-with-its-point-in-bold.md"
+        },
+        {
+          "change_type": "changed",
+          "title": "Planning's research reads the ticket, and a second agent lists what stands twice",
+          "description": "Two agents get the ticket by path, side by side: one maps the code it will touch, one lists what stands twice there. The question writer, the leak check, their two scripts and the exploration map are gone.",
+          "note": "2026-12-31-planning-s-research-reads-the-ticket-and-a-second-agent-lists-what-stands-twice.md"
+        },
+        {
+          "change_type": "changed",
+          "title": "The breakdown page shows the stages, one tree of homes, and the code to sign off",
+          "description": "The page opens with the stages and the user's calls, then one tree of every name and its file, then pseudo code for the critical pieces, details last. Signed-off rules bind like a ruling. What agents alone need moves to breakdown-notes.md, and the message that the page is ready carries no ask.",
+          "note": "2026-12-31-the-breakdown-page-shows-the-stages-one-tree-of-homes-and-the-code-to-sign-off.md"
+        },
+        {
+          "change_type": "changed",
+          "title": "The message after planning asks first, in about 100 words",
+          "description": "The message that ends planning opens with the question and its options, then what was decided, one line each, and what no reviewer read. The read-back, what each choice costs if wrong and the problems left alone go in the plan's files.",
+          "note": "2026-12-31-the-message-after-planning-asks-first-in-about-100-words.md"
+        }
+      ]
     }
   ],
   "lines": [
@@ -3862,6 +3972,38 @@
       "line": "v2.26",
       "tags": [
         "v2.26.0"
+      ],
+      "tickets": null,
+      "withheld": false,
+      "usd": null,
+      "usd_status": "no_data",
+      "prompts": null,
+      "minutes": null,
+      "caught_before_merge": null,
+      "reached_pr_or_prod": null,
+      "escape_status": "no_data",
+      "deltas": null
+    },
+    {
+      "line": "v2.27",
+      "tags": [
+        "v2.27.0"
+      ],
+      "tickets": null,
+      "withheld": false,
+      "usd": null,
+      "usd_status": "no_data",
+      "prompts": null,
+      "minutes": null,
+      "caught_before_merge": null,
+      "reached_pr_or_prod": null,
+      "escape_status": "no_data",
+      "deltas": null
+    },
+    {
+      "line": "v2.28",
+      "tags": [
+        "v2.28.0"
       ],
       "tickets": null,
       "withheld": false,

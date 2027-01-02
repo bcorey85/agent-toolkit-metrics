@@ -3243,6 +3243,88 @@
           "note": "2026-12-31-the-message-after-planning-asks-first-in-about-100-words.md"
         }
       ]
+    },
+    {
+      "tag": "v2.29.0",
+      "date": "2027-01-01",
+      "week": "2026-12-28",
+      "notes": [
+        {
+          "change_type": "changed",
+          "title": "Every page opens with one head, and a phase stop says first how the code works now",
+          "description": "A phase stop opens with what the user has now and how the code works now. Every page of planning, building and closing opens with one head. What only a script reads leaves the page. Two ideas worth learning and one question to recall close the phase stop.",
+          "note": "2027-01-01-every-page-opens-with-one-head-and-a-phase-stop.md"
+        },
+        {
+          "change_type": "changed",
+          "title": "Hook blocks go in the run notes at a phase stop or a close",
+          "description": "A hook block no longer stands on a stop page or a close page. It goes in the run notes there, and in the report everywhere else.",
+          "note": "2027-01-01-hook-blocks-go-in-the-run-notes-at-a-phase-stop-or.md"
+        }
+      ]
+    },
+    {
+      "tag": "v2.30.0",
+      "date": "2027-01-02",
+      "week": "2026-12-28",
+      "notes": [
+        {
+          "change_type": "changed",
+          "title": "A yes to the whole page keeps no copy, clashing name or unused code",
+          "description": "A yes to the whole breakdown page no longer keeps a copy, a clashing name or unused code.",
+          "note": "2027-01-01-a-yes-to-the-whole-page-keeps-no-copy-clashing.md"
+        },
+        {
+          "change_type": "changed",
+          "title": "Commits need no question on the task's branch, and the close pushes once",
+          "description": "A session commits on the task's own branch without asking and pushes once, at the close.",
+          "note": "2027-01-01-commits-need-no-question-on-the-task-s-branch-and.md"
+        }
+      ]
+    },
+    {
+      "tag": "v2.31.0",
+      "date": "2027-01-02",
+      "week": "2026-12-28",
+      "notes": [
+        {
+          "change_type": "changed",
+          "title": "A call about code or a name shows A and B as code",
+          "description": "A choice about code or a name shows both sides as code on the planning page, a phase stop and the close.",
+          "note": "2027-01-01-a-call-about-code-or-a-name-shows-a-and-b-as-code.md"
+        },
+        {
+          "change_type": "changed",
+          "title": "A phase stop opens with why, what we did and where it fits",
+          "description": "A phase stop opens with why, what we did and where it fits, and ends with the next phase's problem.",
+          "note": "2027-01-01-a-phase-stop-opens-with-why-what-we-did-and-where.md"
+        }
+      ]
+    },
+    {
+      "tag": "v2.32.0",
+      "date": "2027-01-02",
+      "week": "2026-12-28",
+      "notes": [
+        {
+          "change_type": "changed",
+          "title": "A close leaves a copy alone when the branch touched none of its places",
+          "description": "A close has an end for a copy or a bad name in older code alone: it stays and is counted.",
+          "note": "2027-01-01-a-close-leaves-a-copy-alone-when-the-branch.md"
+        },
+        {
+          "change_type": "changed",
+          "title": "A stop page ends with your call, after all you need to decide it",
+          "description": "A stop or close page runs from understanding to checking, doubts, what comes next, and last the user's checks and choices.",
+          "note": "2027-01-01-a-stop-page-ends-with-your-call-after-all-you-need.md"
+        },
+        {
+          "change_type": "fixed",
+          "title": "waiting-stops reads the facts file, not the page's code",
+          "description": "waiting-stops --answered works on a stop page that has a code line starting with the word waiting.",
+          "note": "2027-01-01-waiting-stops-reads-the-facts-file-not-the-page-s.md"
+        }
+      ]
     }
   ],
   "lines": [
@@ -4004,6 +4086,70 @@
       "line": "v2.28",
       "tags": [
         "v2.28.0"
+      ],
+      "tickets": null,
+      "withheld": false,
+      "usd": null,
+      "usd_status": "no_data",
+      "prompts": null,
+      "minutes": null,
+      "caught_before_merge": null,
+      "reached_pr_or_prod": null,
+      "escape_status": "no_data",
+      "deltas": null
+    },
+    {
+      "line": "v2.29",
+      "tags": [
+        "v2.29.0"
+      ],
+      "tickets": null,
+      "withheld": false,
+      "usd": null,
+      "usd_status": "no_data",
+      "prompts": null,
+      "minutes": null,
+      "caught_before_merge": null,
+      "reached_pr_or_prod": null,
+      "escape_status": "no_data",
+      "deltas": null
+    },
+    {
+      "line": "v2.30",
+      "tags": [
+        "v2.30.0"
+      ],
+      "tickets": null,
+      "withheld": false,
+      "usd": null,
+      "usd_status": "no_data",
+      "prompts": null,
+      "minutes": null,
+      "caught_before_merge": null,
+      "reached_pr_or_prod": null,
+      "escape_status": "no_data",
+      "deltas": null
+    },
+    {
+      "line": "v2.31",
+      "tags": [
+        "v2.31.0"
+      ],
+      "tickets": null,
+      "withheld": false,
+      "usd": null,
+      "usd_status": "no_data",
+      "prompts": null,
+      "minutes": null,
+      "caught_before_merge": null,
+      "reached_pr_or_prod": null,
+      "escape_status": "no_data",
+      "deltas": null
+    },
+    {
+      "line": "v2.32",
+      "tags": [
+        "v2.32.0"
       ],
       "tickets": null,
       "withheld": false,
